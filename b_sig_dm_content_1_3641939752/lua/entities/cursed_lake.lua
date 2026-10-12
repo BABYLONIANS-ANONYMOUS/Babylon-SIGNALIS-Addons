@@ -1,0 +1,9 @@
+AddCSLuaFile()
+ENT.Type             = "anim"
+ENT.Base             = "pfx_base"
+ENT.PrintName        = "Cursed Lake"
+ENT.Category         = "Cruel - base"
+ENT.Spawnable        = true
+ENT.AdminOnly        = false
+ENT.pfxname          = "[5]_cursed_lake"
+ENT.IconOverride 	 = "materials/ui/cursed_lake.png"

@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/rena_crysis2/swat_truck_decals"
+$translucent 1
+}

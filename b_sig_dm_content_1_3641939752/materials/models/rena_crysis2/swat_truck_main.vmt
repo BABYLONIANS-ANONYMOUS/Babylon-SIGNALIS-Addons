@@ -1,0 +1,22 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/rena_crysis2/swat_truck_main_dif"
+	"$bumpmap" "models/rena_crysis2/swat_truck_main_ddn"
+"$envmap" "env_cubemap"
+"$envmaptint" "[ .1 .1 .1 ]"
+$normalmapalphaenvmapmask 1
+	"$detail"		"models\rena_crysis2\paint_detail"
+	"$detailscale"	"20"
+	"$detailblendfactor"	"1"
+	"$detailblendmode" "0"
+	"$phong"				"1"
+	"$phongalbedotint"		"1"
+	"$phongboost"			"20"
+	"$phongexponent"		"5"
+	"$phongexponenttexture"	"models\vehicle_exp"
+	"$phongfresnelranges"	"[1 1 1]"
+
+	"$rimlight"				"1"
+	"$rimlightboost"		"2"
+	"$rimlightexponent" 		"10"
+}

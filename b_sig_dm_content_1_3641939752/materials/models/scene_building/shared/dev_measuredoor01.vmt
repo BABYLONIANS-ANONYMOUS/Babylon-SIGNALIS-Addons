@@ -1,0 +1,6 @@
+"vertexlitgeneric"
+{
+	// original shader: basetimeslightmap
+	"$basetexture" "dev/dev_measuredoor01"
+	"$surfaceprop" "concrete"
+}

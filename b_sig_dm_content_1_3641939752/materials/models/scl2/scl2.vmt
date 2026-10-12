@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/SCL2/SCL2"
+	"$nocull" "1"
+	"$translucent" "1"
+	$surfaceprop glass
+}

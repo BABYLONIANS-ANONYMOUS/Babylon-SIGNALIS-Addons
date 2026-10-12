@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/psou_lstr/cinematic_body"
+	$nocull 1
+}

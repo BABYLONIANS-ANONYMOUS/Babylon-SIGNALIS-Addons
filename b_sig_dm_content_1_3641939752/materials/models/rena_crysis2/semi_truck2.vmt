@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/rena_crysis2/semi_truck"
+	"$bumpmap" "models/rena_crysis2/semi_truck_ddn"
+}

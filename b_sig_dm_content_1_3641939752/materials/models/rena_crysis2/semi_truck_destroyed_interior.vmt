@@ -1,0 +1,23 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/rena_crysis2/semi_truck"
+	"$bumpmap" "models/rena_crysis2/semi_truck_destroyed_ddn"
+	"$detail"		"models\rena_crysis2\burned_car_diff"
+	"$detailscale"	"1"
+	"$detailblendfactor"	"1.1"
+	"$detailblendmode" "4"
+$envmap env_cubemap
+$normalmapalphaenvmapmask 1
+$envmaptint "[ .075 .075 .075 ]"
+
+	"$phong"				"1"
+	"$phongalbedotint"		"1"
+	"$phongboost"			"5"
+	"$phongexponent"		"15"
+	"$phongexponenttexture"	"models\vehicle_exp"
+	"$phongfresnelranges"	"[.5 1 2]"
+
+	"$rimlight"				"0"
+	"$rimlightboost"		"2"
+	"$rimlightexponent" 		"3"
+}

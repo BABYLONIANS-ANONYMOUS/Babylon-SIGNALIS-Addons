@@ -1,0 +1,9 @@
+"UnlitGeneric" 
+{ 
+	"$basetexture"		"vgui/entities/penitentiary_alarm" 
+	"$vertexcolor" 		1 
+	"$vertexalpha" 		1 
+	"$nolod" 			1 
+	"$additive" "0"
+                "$selfillum" "1"
+} 

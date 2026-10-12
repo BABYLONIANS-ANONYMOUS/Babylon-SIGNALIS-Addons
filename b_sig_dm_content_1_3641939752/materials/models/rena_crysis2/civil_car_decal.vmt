@@ -1,0 +1,9 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/rena_crysis2/decal_diff"
+$translucent 1
+	"$detail"		"models\rena_crysis2\burned_car_diff"
+	"$detailscale"	"1"
+	"$detailblendfactor"	".7"
+	"$detailblendmode" "2"
+}

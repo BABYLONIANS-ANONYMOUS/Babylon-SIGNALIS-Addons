@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/psou_lstr/bodyarmor33"
+	$nocull 1
+}

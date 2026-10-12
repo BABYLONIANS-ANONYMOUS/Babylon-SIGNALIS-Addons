@@ -1,0 +1,19 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/rena_crysis2/civil_car_c_diff"
+	"$bumpmap" "models/rena_crysis2/civil_car_c_ddn"
+	"$detail"		"models\rena_crysis2\burned_car_diff"
+	"$detailscale"	"1"
+	"$detailblendfactor"	".50"
+	"$detailblendmode" "3"
+	"$phong"				"1"
+	"$phongalbedotint"		"1"
+	"$phongboost"			"20"
+	"$phongexponent"		"15"
+	"$phongexponenttexture"	"models\vehicle_exp"
+	"$phongfresnelranges"	"[.5 1 2]"
+
+	"$rimlight"				"1"
+	"$rimlightboost"		"2"
+	"$rimlightexponent" 		"3"
+}

@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/entities/edit_vfx"
+	"$vertexalpha" 1
+	"$vertexcolor" 1
+}

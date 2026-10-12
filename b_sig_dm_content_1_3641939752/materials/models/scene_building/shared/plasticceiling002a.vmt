@@ -1,0 +1,7 @@
+"vertexlitgeneric"
+{
+	// original shader: basetimeslightmap
+	"$basetexture" "props/plasticceiling002a"
+	"$surfaceprop" "plastic"
+	"%keywords" "borealis"
+}

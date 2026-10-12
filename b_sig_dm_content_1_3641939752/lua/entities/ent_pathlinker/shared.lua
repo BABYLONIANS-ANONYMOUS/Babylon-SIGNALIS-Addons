@@ -1,0 +1,10 @@
+ENT.Type = "anim"  
+ENT.Base = "base_gmodentity"     
+ENT.PrintName		= "Path Linker"  
+ENT.Author			= "TR@VIESO"
+ENT.Category 		= "" 
+ENT.Contact		= ""  
+ENT.Purpose		= ""  
+ENT.Instructions	= ""  
+ENT.Spawnable			= false
+ENT.AdminSpawnable		= false
