@@ -1,0 +1,22 @@
+patch
+{
+	include "materials/eternalis/models/posters/patch/posters_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/posters/stamina"
+		$bumpmap "eternalis/models/posters/stamina_n"
+
+		$phong "1"
+		$phongexponent "0"
+		$phongboost "5"
+		$phongfresnelranges    "[1 0 0]"
+	
+		$phongwarptexture  "eternalis/models/posters/iridescence/bloody_warp"
+		$phongexponenttexture "eternalis/models/posters/stamina_n"
+
+		$phongalbedotint "1"
+		$phongalbedoboost 50
+	}
+}
+
+

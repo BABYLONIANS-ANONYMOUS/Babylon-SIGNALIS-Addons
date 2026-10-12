@@ -1,0 +1,22 @@
+patch
+{
+	include "materials/eternalis/models/posters/patch/posters_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/posters/map_universe"
+		$bumpmap "eternalis/models/posters/map_universe_n"
+
+		$phong "1"
+		$phongexponent "0"
+		$phongboost "3"
+		$phongfresnelranges    "[0.8 0.9 2]"
+	
+		$phongwarptexture  "eternalis/models/posters/iridescence/black_warp"
+		$phongexponenttexture "eternalis/models/posters/map_universe_n"
+
+		$phongalbedotint "1"
+		$phongalbedoboost 50
+	}
+}
+
+

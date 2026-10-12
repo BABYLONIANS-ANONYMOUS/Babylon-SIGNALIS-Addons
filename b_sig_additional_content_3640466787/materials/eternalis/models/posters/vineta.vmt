@@ -1,0 +1,22 @@
+patch
+{
+	include "materials/eternalis/models/posters/patch/posters_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/posters/vineta"
+		$bumpmap "eternalis/models/posters/vineta_n"
+
+		$phong "1"
+		$phongexponent "0"
+		$phongboost "3"
+		$phongfresnelranges    "[1 0.9 2]"
+	
+		$phongwarptexture  "eternalis/models/posters/iridescence/blue_warp"
+		$phongexponenttexture "eternalis/models/posters/vineta_n"
+
+		$phongalbedotint "1"
+		$phongalbedoboost 50
+	}
+}
+
+

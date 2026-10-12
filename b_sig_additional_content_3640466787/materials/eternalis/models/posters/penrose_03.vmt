@@ -1,0 +1,23 @@
+patch
+{
+	include "materials/eternalis/models/posters/patch/posters_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/posters/penrose_03"
+		$bumpmap "eternalis/models/posters/penrose_03_n"
+
+		$phong "1"
+		$phongexponent "0"
+		$phongboost "3"
+		$phongfresnelranges    "[0.4 0.9 2.6]"
+	
+		$phongwarptexture  "eternalis/models/posters/iridescence/black_warp"
+		$phongexponenttexture "eternalis/models/posters/penrose_03_n"
+
+		$phongalbedotint "1"
+		$phongalbedoboost 50
+	}
+}
+
+
+

@@ -1,0 +1,21 @@
+patch
+{
+	include "materials/eternalis/models/posters/patch/posters_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/posters/falke"
+		$bumpmap "eternalis/models/posters/falke_n"
+
+		$phong "1"
+		$phongexponent "0"
+		$phongboost "3"
+		$phongfresnelranges    "[0.4 0.9 2.6]"
+	
+		$phongwarptexture  "eternalis/models/posters/iridescence/rgb_warp"
+		$phongexponenttexture "eternalis/models/posters/falke_n"
+
+		$phongalbedotint "1"
+		$phongalbedoboost 50
+	}
+}
+

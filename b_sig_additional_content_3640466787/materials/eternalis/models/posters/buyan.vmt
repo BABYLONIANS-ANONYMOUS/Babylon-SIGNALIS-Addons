@@ -1,0 +1,22 @@
+patch
+{
+	include "materials/eternalis/models/posters/patch/posters_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/posters/buyan"
+		$bumpmap "eternalis/models/posters/buyan_n"
+
+		$phong "1"
+		$phongexponent "0"
+		$phongboost "3"
+		$phongfresnelranges    "[4 0 2]"
+	
+		$phongwarptexture  "eternalis/models/posters/iridescence/green_warp"
+		$phongexponenttexture "eternalis/models/posters/buyan_n"
+
+		$phongalbedotint "1"
+		$phongalbedoboost 50
+	}
+}
+
+

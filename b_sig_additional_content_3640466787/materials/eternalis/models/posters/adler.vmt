@@ -1,0 +1,22 @@
+patch
+{
+	include "materials/eternalis/models/posters/patch/posters_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/posters/adler"
+		$bumpmap "eternalis/models/posters/adler_n"
+
+		$phong "1"
+		$phongexponent "0"
+		$phongboost "3"
+		$phongfresnelranges    "[0.8 10 0.5]"
+	
+		$phongwarptexture  "eternalis/models/posters/iridescence/flag_warp"
+		$phongexponenttexture "eternalis/models/posters/adler_n"
+
+		$phongalbedotint "1"
+		$phongalbedoboost 50
+	}
+}
+
+

@@ -1,0 +1,40 @@
+hook.Add("PopulateToolMenu", "GUIScalerToolMenu", function()
+	spawnmenu.AddToolMenuOption("Options", "GUI Scaler", "GUIScalerConfigurer", "Configure", "", "", function(panel)
+		panel:ClearControls()
+		panel:Help("Configure your GUI Scale!")
+		
+		panel:Help(" ")
+        panel:Help("Select what gets scaled: (0 - EVERYTHING, 1 - SPAWNMENU, 2 - SPAWNMENU & CONTEXT)")
+		panel:NumSlider("------>","guiscaler_only_spawnmenu",0,2,0)
+        
+		panel:NumSlider("Scale Multiplier","guiscaler_scale_multiplier",0.1,5.00,2)
+		panel:Help(" ")
+		panel:NumSlider("Font Boldness Multiplier","guiscaler_font_boldness_multiplier",0.1,2.00,1)
+		panel:NumSlider("Font Scale Multiplier","guiscaler_font_scale_multiplier",0.1,2.00,1)
+		panel:Help(" ")
+		panel:NumSlider("Tab Height Multiplier","guiscaler_tab_height_multiplier",0.1,10.00,2)
+		panel:Help(" ")
+        panel:Help("The margin between the tabs and the content list. (for spawnmenu)")
+        panel:NumSlider("Top Margin Multiplier","guiscaler_top_margin_multiplier",0.1,10.00,2)
+
+		panel:Help(" ")
+        panel:Help("The height of the context bar (bar at the top when in spawn/context menu)")
+        panel:NumSlider("Context Bar Height Multiplier","guiscaler_contextbar_height_multiplier",0.1,10.00,2)
+
+		panel:Help(" ")
+		panel:Help("Scale Trees? (0 - NO, 1 - YES, 2 - YES BUT IGNORE TOOL MENU)")
+		panel:NumSlider("(Reset then Update)","guiscaler_scale_tree_nodes",0,2,0)
+
+		panel:Help(" ")
+		local help = panel:Help("!!!WARNING!!! THIS HAS A CHANCE TO *RE-RENDER* ALL SPAWN ICONS IN SPAWN LISTS. IT COULD POTENTIALLY CRASH YOUR GAME")
+		help:SetTextColor(Color(225,27,27))
+		panel:CheckBox("Scale Prop Spawnicons?","guiscaler_scale_spawnicons")
+
+		panel:Help(" ")
+        panel:Help("Report any bugs in the BUG REPORTS discussion on the workshop page!")
+        panel:Help(" ")
+
+		panel:Button("Update","guiscaler_update_with_font",{})
+		panel:Button("Debug Reset","guiscaler_reset",{})
+	end)
+end)

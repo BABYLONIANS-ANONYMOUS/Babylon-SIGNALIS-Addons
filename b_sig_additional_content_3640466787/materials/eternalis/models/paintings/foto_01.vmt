@@ -1,0 +1,13 @@
+patch
+{
+	include "materials/eternalis/models/paintings/patch/paintings_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/paintings/foto_01"
+	}
+}
+
+
+
+
+

@@ -1,0 +1,21 @@
+patch
+{
+	include "materials/eternalis/models/posters/patch/posters_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/posters/service"
+		$bumpmap "eternalis/models/posters/service_n"
+
+		$phong "1"
+		$phongexponent "0"
+		$phongboost "3"
+		$phongfresnelranges    "[0.4 0.9 2.6]"
+	
+		$phongwarptexture  "eternalis/models/posters/iridescence/orange_warp"
+		$phongexponenttexture "eternalis/models/posters/service_n"
+
+		$phongalbedotint "1"
+		$phongalbedoboost 50
+	}
+}
+
