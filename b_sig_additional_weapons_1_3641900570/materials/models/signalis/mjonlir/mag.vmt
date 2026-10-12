@@ -1,0 +1,20 @@
+"VertexLitGeneric"
+{
+$basetexture "models\signalis\mjonlir\mag"
+    "$bumpmap" "models\signalis\shader\n"
+
+    "$lightwarptexture" "models\signalis\shader\lightwarpshader"
+	
+	"$ambientocclusion" 1
+
+	"$model" 1
+
+      $emissiveblendenabled    1 
+ 	  $emissiveblendtexture    "models\signalis\shader\White" 
+	  $emissiveblendbasetexture    "models\signalis\heckler\VTF\Bits" 
+ 	  $emissiveblendtint    "[1 1 1]" 
+ 	  $emissiveblendstrength    "0" 
+ 	  $emissiveblendscrollvector    "[0 0 0]" 
+
+
+}

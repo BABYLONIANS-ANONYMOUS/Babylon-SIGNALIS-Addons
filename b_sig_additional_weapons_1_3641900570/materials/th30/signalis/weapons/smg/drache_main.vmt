@@ -1,0 +1,21 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "th30\signalis\weapons\SMG\Drache_Main"
+	
+	"$nocull" 1
+
+               "$bumpmap" "th30\signalis\weapons\SMG\n"
+
+               "$lightwarptexture" "th30\signalis\weapons\SMG\lightwarpshader"
+	
+	"$ambientocclusion" 1
+
+	"$model" 1
+
+                   $emissiveblendenabled    1 
+ 	   $emissiveblendtexture    "th30\signalis\weapons\SMG\White" 
+ 	   $emissiveblendbasetexture    "th30\signalis\weapons\SMG\Drache_Main"
+ 	   $emissiveblendtint    "[1 1 1]" 
+ 	   $emissiveblendstrength    ".075" 
+ 	   $emissiveblendscrollvector    "[0 0 0]" 
+}

@@ -1,0 +1,13 @@
+unlitgeneric
+{
+$basetexture 	"models/lowpoly/scope/reticle_tri"
+$bumpmap	"models/lowpoly/scope/flat"
+//
+$phong		1
+$nocull		1
+$selfillum		1
+//
+$alphatest		1
+$alphatestreference 	.5
+$allowalphatocoverage 	1
+}

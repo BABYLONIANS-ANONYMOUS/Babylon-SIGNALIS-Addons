@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+$basetexture "models\signalis\akula\Scope"
+"$nocull" 1
+"$bumpmap" "models\signalis\shader\n"
+"$lightwarptexture" "models\signalis\shader\lightwarpshader"
+"$ambientocclusion" 1
+"$alphatest" 1
+"$model" 1
+$emissiveblendenabled    1 
+$emissiveblendtexture    "models\signalis\shader\White" 
+$emissiveblendbasetexture    "models\signalis\akula\Scope"
+$emissiveblendtint    "[1 1 1]" 
+$emissiveblendstrength    "0" 
+$emissiveblendscrollvector    "[0 0 0]" 
+}

@@ -1,0 +1,21 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "th30\signalis\weapons\CZ75\Ammo8mm"
+	
+	"$nocull" 1
+
+               "$bumpmap" "th30\signalis\weapons\CZ75\n"
+
+               "$lightwarptexture" "th30\signalis\weapons\CZ75\lightwarpshader"
+	
+	"$ambientocclusion" 1
+
+	"$model" 1
+
+                   $emissiveblendenabled    1 
+ 	   $emissiveblendtexture    "th30\signalis\weapons\CZ75\White" 
+ 	   $emissiveblendbasetexture    "th30\signalis\weapons\CZ75\Ammo8mm"
+ 	   $emissiveblendtint    "[1 1 1]" 
+ 	   $emissiveblendstrength    ".075" 
+ 	   $emissiveblendscrollvector    "[0 0 0]" 
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	$basetexture				"models\weapons\stg44_remake\vampir_crosshair"
+	$translucent "1"
+}

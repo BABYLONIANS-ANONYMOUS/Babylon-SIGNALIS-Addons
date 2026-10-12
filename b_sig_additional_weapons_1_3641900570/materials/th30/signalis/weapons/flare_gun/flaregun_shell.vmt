@@ -1,0 +1,14 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "th30\signalis\weapons\FLARE_GUN\flaregun_shell_d"
+	//"$bumpmap" "models/Krazy/GTAV/Weapons/flaregun_b"
+	//"$phongexponenttexture" "models/Krazy/GTAV/Weapons/flaregun_s"
+	"$envmaptint" "[0.14 0.14 0.14]"
+	"$model" 1
+	"$phong" 1
+	"$phongboost" .01
+	"$rimlight" 1
+	"$rimlightexponent"       11
+	"$phongfresnelranges" "[1.2 3 8]"
+
+}
