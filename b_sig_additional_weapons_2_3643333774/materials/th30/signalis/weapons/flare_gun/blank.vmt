@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "th30\signalis\weapons\FLARE_GUN\blank"
+
+                 "$alpha" 0
+				 "$translucent" 1
+}

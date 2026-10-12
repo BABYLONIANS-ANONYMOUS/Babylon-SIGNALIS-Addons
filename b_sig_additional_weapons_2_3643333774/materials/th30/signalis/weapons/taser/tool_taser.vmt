@@ -1,0 +1,22 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "th30\signalis\weapons\TASER\tool_taser"
+
+"$nocull" 1
+
+               "$bumpmap" "th30\signalis\weapons\TASER\n"
+
+               "$lightwarptexture" "th30\signalis\weapons\TASER\lightwarpshader"
+	
+	"$ambientocclusion" 1
+
+	"$model" 1
+
+                   $emissiveblendenabled    1 
+ 	   $emissiveblendtexture    "th30\signalis\weapons\TASER\White" 
+ 	   $emissiveblendbasetexture    "th30\signalis\weapons\TASER\tool_taser"
+ 	   $emissiveblendtint    "[1 1 1]" 
+ 	   $emissiveblendstrength    ".075" 
+ 	   $emissiveblendscrollvector    "[0 0 0]" 
+
+}

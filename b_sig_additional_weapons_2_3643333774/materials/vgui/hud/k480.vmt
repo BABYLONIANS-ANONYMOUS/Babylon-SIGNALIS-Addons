@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/hud/k480"
+	$translucent "1"
+	$nocull "1"
+	$ignorez "1"
+	$vertexcolor "1"
+	$vertexalpha "1"
+}
