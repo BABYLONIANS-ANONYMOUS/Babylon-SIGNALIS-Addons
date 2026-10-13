@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+"$basetexture" "models/left4dead/vehicles/box"
+$blendtintbybasealpha 1
+$model 1
+}

@@ -1,0 +1,11 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/left4dead\vehicles/racecar2"
+$surfaceprop metal
+$model 1
+$phong 1
+$phongboost 2
+$phongexponent 60
+$phongfresnelranges "[.5 1 1]"
+$basemapalphaphongmask 1
+}

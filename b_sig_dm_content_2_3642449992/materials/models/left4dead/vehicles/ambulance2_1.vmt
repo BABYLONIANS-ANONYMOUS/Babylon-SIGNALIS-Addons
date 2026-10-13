@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead/vehicles/ambulance2_1"
+$envmap env_cubemap
+$envmapmask "models\left4dead/vehicles\ambulance_ref"
+$envmaptint "[.25 .25 .25]"
+}

@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/warden/scp_apc/apc_seats"
+	$bumpmap "models/warden/scp_apc/apc_seats_n"
+	
+	$selfillum "1"
+	$selfillummask "models/warden/scp_apc/apc_seats_em"
+	
+	$phong "1"
+	$phongboost  "128"
+	$phongalbedotint "1"
+	$phongexponenttexture "models/warden/scp_apc/exp"
+	$phongfresnelranges  "[0.05 0.5 1]"
+}

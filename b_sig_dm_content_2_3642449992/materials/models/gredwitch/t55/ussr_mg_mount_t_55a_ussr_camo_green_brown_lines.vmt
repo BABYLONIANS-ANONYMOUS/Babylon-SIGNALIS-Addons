@@ -1,0 +1,12 @@
+"patch"
+{
+include "materials/models/gredwitch/common/base_wt.vmt"
+insert
+{
+$basetexture				"models/gredwitch/t55/ussr_mg_mount_t_55a_c"
+$bumpmap				"models/gredwitch/t55/ussr_mg_mount_t_55a_n"
+
+$detail 					"models/gredwitch/common/ussr_camo_green_brown_lines"
+// $detailscale                1.5
+}
+}

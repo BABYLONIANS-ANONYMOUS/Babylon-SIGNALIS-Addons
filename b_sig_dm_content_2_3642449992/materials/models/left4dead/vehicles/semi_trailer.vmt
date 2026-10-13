@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead\vehicles/Semi_trailer"
+$envmap env_cubemap
+$envmapmask "models\left4dead\vehicles\Semi_trailer_ref"
+
+
+$envmaptint "[.2 .2 .2]"
+}

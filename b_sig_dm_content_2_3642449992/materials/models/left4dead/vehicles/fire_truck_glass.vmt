@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+
+$baseTexture "models/left4dead/vehicles/fire_truck_glass.vtf"
+$surfaceprop glass
+$envmap env_cubemap
+$envmaptint "[0.7 0.7 0.7]"
+
+}

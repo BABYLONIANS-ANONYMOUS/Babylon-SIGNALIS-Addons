@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/warden/shared/truck_wheel"
+	$bumpmap "models/warden/shared/truck_wheel_n"
+}

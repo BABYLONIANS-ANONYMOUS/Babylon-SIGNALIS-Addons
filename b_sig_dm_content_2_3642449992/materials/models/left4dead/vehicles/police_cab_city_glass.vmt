@@ -1,0 +1,27 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead\vehicles/police_cab_city_glass"
+$bumpmap "models\left4dead\vehicles\blank_normal"
+$translucent 1
+$envmap env_cubemap
+$envmaptint "[.8 .8 .8]"
+$basemapalphaenvmapmask 1
+$envmapfresnel 1
+$invertphongmask 1
+$halflambert 1
+$phong 1
+$phongexponent 500
+$phongboost 1
+$phongfresnelranges "[.3 .6 4]"
+
+
+"$colorfix" "{255 255 255}"
+"Proxies"
+	{
+		"Equals"
+		{
+			srcVar1 $colorfix
+			resultVar $color
+		}
+	}
+}

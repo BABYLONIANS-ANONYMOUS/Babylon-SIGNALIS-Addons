@@ -1,0 +1,11 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead/vehicles/PickupTruck"
+$Envmap env_cubemap
+$EnvmapMask "models\left4dead/vehicles\PickupTruck_ref"
+$EnvmapTint "[1 1 1]"
+$EnvmapSaturation ".75"
+$BlendTintByBaseAlpha 1
+$envmapfresnel 1
+$envmapFresnelMinMaxExp "[.05 .35 1]"
+}

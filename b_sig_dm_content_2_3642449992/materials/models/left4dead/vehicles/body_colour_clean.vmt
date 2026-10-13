@@ -1,0 +1,11 @@
+"VertexlitGeneric"
+{
+"$basetexture" "models/left4dead/vehicles/body_colour2"
+$surfaceprop metal
+$bumpmap "models/left4dead/vehicles/body_colour_normal"
+$basemapalphaphongmask 1
+$phong 1
+$phongexponent 3
+$phongboost 3
+$phongfresnelranges "[.2 .5 1]"
+}

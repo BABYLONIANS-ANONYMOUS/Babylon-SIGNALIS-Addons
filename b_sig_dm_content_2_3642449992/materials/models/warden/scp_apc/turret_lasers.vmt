@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	$basetexture "models/warden/scp_apc/turret_lasers"
+	
+	$translucent "1"
+}

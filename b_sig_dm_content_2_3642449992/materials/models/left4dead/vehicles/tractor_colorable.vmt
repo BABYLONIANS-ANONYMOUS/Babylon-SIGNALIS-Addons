@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead/vehicles/tractor_colorable"
+$blendtintbybasealpha 1
+}

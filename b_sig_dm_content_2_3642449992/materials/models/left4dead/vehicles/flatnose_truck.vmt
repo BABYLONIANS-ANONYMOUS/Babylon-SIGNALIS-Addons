@@ -1,0 +1,13 @@
+VertexLitGeneric
+{
+
+$basetexture "Models/left4dead/vehicles/flatnose_truck"
+
+$surfaceprop metal
+$model 1
+$blendtintbybasealpha 1
+
+
+
+
+}

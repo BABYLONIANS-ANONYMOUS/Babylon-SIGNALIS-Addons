@@ -1,0 +1,8 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\left4dead\vehicles\truck_nuke"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\left4dead\vehicles\truck_nuke_ref"
+	"$blendtintbybasealpha" 1
+
+}

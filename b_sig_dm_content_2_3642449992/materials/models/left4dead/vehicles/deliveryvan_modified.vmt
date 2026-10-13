@@ -1,0 +1,18 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead\vehicles/DeliveryVan_Modified"
+$Alphatest 1
+
+
+$Alphatestreference ".75"
+
+"$colorfix" "{255 255 255}"
+"Proxies"
+	{
+		"Equals"
+		{
+			srcVar1 $colorfix
+			resultVar $color
+		}
+	}
+}

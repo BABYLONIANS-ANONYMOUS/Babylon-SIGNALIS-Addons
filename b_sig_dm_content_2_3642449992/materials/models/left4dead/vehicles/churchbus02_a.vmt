@@ -1,0 +1,8 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/left4dead/vehicles/churchbus02_a"
+$envmap env_cubemap
+$envmaptint "[.4 .4 .4]"
+$basealphaenvmapmask 1
+$surfaceprop metal
+}

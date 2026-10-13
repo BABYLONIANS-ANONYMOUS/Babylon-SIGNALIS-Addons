@@ -1,0 +1,12 @@
+"patch"
+{
+include "materials/models/gredwitch/common/base_wt.vmt"
+insert
+{
+$basetexture				"models/gredwitch/t55/t_55a_gun_c"
+$bumpmap				"models/gredwitch/t55/t_55a_gun_n"
+
+$detail 					"models/gredwitch/common/ussr_camo_deform"
+$detailscale				"1.5"
+}
+}

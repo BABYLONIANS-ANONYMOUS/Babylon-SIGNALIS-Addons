@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+"$basetexture"	"models\left4dead/vehicles\wagon_interior"
+
+"$colorfix" "{255 255 255}"
+"Proxies"
+	{
+		"Equals"
+		{
+			srcVar1 $colorfix
+			resultVar $color
+		}
+	}
+}

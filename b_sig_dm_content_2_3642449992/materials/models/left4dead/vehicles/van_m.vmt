@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+"$basetexture" "models/left4dead/vehicles/van_m"
+$envmap env_cubemap
+$envmapmask "models\left4dead\vehicles\van_m_ref"
+$envmaptint "[1 1 1]"
+$envmapcontrast ".7"
+$envmapsaturation ".2"
+$blendtintbybasealpha "1"
+}

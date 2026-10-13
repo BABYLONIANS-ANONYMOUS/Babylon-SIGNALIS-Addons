@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead/vehicles/Floodlight_Generator_Switch01"
+$Envmap env_cubemap
+$EnvmapMask "models\left4dead/vehicles\Floodlight_Generator_Switch01_ref"
+}

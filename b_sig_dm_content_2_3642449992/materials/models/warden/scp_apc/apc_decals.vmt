@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/warden/scp_apc/apc_decals"
+	
+	$translucent "1"
+}

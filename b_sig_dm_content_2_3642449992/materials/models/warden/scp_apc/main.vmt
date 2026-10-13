@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/warden/scp_apc/apc_lights"
+	
+	"$detail" "models/warden/scp_apc/apc_lights_em"   
+	"$detailscale" "1"
+	"$detailblendfactor" "0"   
+	"$detailblendmode" "5"
+}

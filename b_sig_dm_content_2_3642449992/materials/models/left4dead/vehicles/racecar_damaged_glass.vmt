@@ -1,0 +1,12 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead\vehicles\racecar_damaged_glass"
+$bumpmap "effects\flat_normal"
+$translucent 1
+$invertphongmask 1
+$halflambert 1
+$phong 1
+$phongexponent 500
+$phongboost 1
+$phongfresnelranges "[.3 .6 4]"
+}

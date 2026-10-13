@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead\vehicles/van_interior"
+$surfaceprop metal
+$model 1
+$blendtintbybasealpha 1
+}

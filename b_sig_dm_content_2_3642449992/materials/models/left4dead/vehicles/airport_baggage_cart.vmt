@@ -1,0 +1,8 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead/vehicles/airport_baggage_cart"
+$envmap env_cubemap
+$envmapmask "models\left4dead/vehicles\airport_baggage_cart_ref"
+$envmapcontrast ".3"
+$envmapsaturation ".2"
+}

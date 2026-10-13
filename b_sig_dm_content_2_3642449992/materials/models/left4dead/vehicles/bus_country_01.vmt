@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/left4dead/vehicles/bus_country_01"
+$envmap env_cubemap
+$envmapmask "models\left4dead/vehicles\Bus01_A_ref"
+$envmapcontrast ".3"
+$envmapsaturation ".5"
+
+$blendtintbybasealpha 1
+}

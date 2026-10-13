@@ -1,0 +1,8 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead/vehicles/army_truck"
+$envmap env_cubemap
+$envmapmask "models\left4dead/vehicles\army_truck_ref"
+$envmapsaturation ".7"
+$envmapcontrast ".7"
+}

@@ -1,0 +1,24 @@
+"VertexlitGeneric"
+{
+
+"$basetexture" "models/left4dead/vehicles/4carz1024clean"
+
+$surfaceprop metal
+$model 1
+$blendtintbybasealpha 1
+
+
+
+
+
+
+
+$envmap env_cubemap
+
+$envmapmask "Models/left4dead/vehicles/4carz1024_envmask"
+
+$envmaptint "[.4 .4 .4]"
+
+
+
+}

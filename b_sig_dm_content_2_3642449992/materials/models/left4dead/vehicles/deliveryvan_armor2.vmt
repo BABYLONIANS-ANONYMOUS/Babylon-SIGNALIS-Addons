@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead\vehicles/DeliveryVan_Armor2"
+
+$blendtintbybasealpha 1
+}

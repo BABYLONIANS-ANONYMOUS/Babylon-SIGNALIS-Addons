@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead\vehicles/airport_catering2_truck1"
+$envmap env_cubemap
+$envmapmask "models\left4dead\vehicles\airport_catering_truck1_ref"
+$envmapcontrast ".7"
+$envmapsaturation ".5"
+$blendtintbybasealpha 1
+}

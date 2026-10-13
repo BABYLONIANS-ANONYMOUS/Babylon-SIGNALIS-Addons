@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/left4dead\vehicles/hummer"
+$blendtintbybasealpha 1
+}

@@ -1,0 +1,12 @@
+"patch"
+{
+include "materials/models/gredwitch/common/base_wt.vmt"
+insert
+{
+$basetexture				"models/gredwitch/t54/t_54_1951_turret_c"
+$bumpmap				"models/gredwitch/t54/t_54_1951_turret_n"
+
+$detail 					"models/gredwitch/common/ussr_camo_winter_net"
+$detailscale				"1.5"
+}
+}

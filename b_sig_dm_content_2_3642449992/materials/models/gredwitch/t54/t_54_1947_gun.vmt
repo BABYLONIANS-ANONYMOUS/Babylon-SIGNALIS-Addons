@@ -1,0 +1,10 @@
+"patch"
+{
+include "materials/models/gredwitch/common/base_wt.vmt"
+insert
+{
+$basetexture				"models/gredwitch/t54/t_54_1947_gun_c"
+$bumpmap				"models/gredwitch/t54/t_54_1947_gun_n"
+
+}
+}

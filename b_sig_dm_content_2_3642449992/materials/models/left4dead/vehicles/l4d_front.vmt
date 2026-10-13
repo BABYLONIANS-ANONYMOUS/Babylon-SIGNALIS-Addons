@@ -1,0 +1,9 @@
+"VertexlitGeneric"
+{
+"$basetexture" "models/left4dead\vehicles/l4d_front"
+$halflambert 1
+"$alphatest" 1
+$AlphaTestReference ".9"
+$model 1
+$halflambert 1
+}

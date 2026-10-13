@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\ordoredactus\platforms/gun_platform_chaos_basecolor"
+	"$bumpmap" "models\ordoredactus\platforms/gun_platform_chaos_normal"
+
+	"$Phong"			"0.3"
+	"$PhongBoost"			"3"
+	"$phongexponent"		"800"
+	"$PhongFresnelRanges"		"[.05 0.5 1]"
+}

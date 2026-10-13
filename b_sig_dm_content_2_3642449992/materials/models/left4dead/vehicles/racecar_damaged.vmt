@@ -1,0 +1,10 @@
+VertexLitGeneric
+{
+$baseTexture "models\left4dead\vehicles\racecar_damaged"
+$surfaceprop metal
+$model 1
+$phong 1
+$phongboost 2
+$phongexponent 60
+$phongfresnelranges "[.5 1 1]"
+}

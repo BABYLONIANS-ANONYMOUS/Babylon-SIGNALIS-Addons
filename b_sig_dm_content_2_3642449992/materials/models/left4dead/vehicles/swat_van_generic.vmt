@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\left4dead\vehicles/SWAT_Van"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\left4dead\vehicles\SWAT_Van_ref"
+}

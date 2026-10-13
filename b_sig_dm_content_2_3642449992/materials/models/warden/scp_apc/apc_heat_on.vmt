@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/warden/scp_apc/apc_heat"
+	$selfillum "1"
+}
