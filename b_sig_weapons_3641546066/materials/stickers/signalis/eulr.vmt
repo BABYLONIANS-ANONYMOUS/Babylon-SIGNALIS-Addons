@@ -1,0 +1,8 @@
+"vertexlitgeneric"
+{
+	"$basetexture"	"stickers\signalis\eulr"
+     // "$bumpmap" 	"stickers\signalis\eulr"
+     // "$phong" "1"
+     "$alphatest"	"1"
+     "$decal"		"1"
+}

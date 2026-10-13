@@ -1,0 +1,39 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "shootnstar\signalis\weapons\kolisch\kolisch_Alt"
+	"$alphatest" 1
+	"$lightwarptexture" "th30\signalis\shader\lightwarpshader"
+	"$nocull" 1
+	"$detail" "shootnstar\signalis\weapons\kolisch\kolisch_Alt_g"
+	"$detailscale" "1"
+	"$detailblendfactor" "0.5"
+	"$detailblendmode" "5"
+
+	"$phongwarptexture" "models/weapons/arc9/uplp/phongwarp"
+
+    "$bumpmap" "shootnstar\signalis\weapons\kolisch\kolisch_Alt_n"
+    "$phongexponenttexture" "shootnstar\signalis\weapons\kolisch\kolisch_Alt_e"
+    "$color2" "[1 1 1]"
+//    "$blendtintbybasealpha" "1"
+
+    "$phong" "1"
+    "$phongboost" "0.5"
+	"$phongalbedoboost" "45"
+    "$phongfresnelranges" "[0 0.1 1]"
+    "$phongalbedotint" "1"
+	
+	"$normalmapalphaenvmapmask" "1"
+    "$envmapfresnel" "0"
+    "$envmap" "env_cubemap"
+    "$envmaptint" "[0.2 0.2 0.2]"
+
+    "Proxies"
+    {
+        "Arc9EnvMapTint"
+        {
+            "specularity" "0.25"             //0.25, 0.5, 0.75, 1
+            "min" "0"
+            "max" "0.08"                       //change this if too bright in game
+        }
+    }
+}

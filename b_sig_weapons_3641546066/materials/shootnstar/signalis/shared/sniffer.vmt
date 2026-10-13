@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "shootnstar\signalis\shared\sniffer"
+
+               "$lightwarptexture" "th30\signalis\shader\lightwarpshader"
+}

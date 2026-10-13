@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "th30\signalis\shader\blank"
+
+                 "$alpha" 0
+				 "$translucent" 1
+}

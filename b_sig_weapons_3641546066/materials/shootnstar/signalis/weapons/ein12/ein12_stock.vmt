@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "shootnstar\signalis\weapons\ein12\Ein12_Stock"
+	"$bumpmap" "th30\signalis\shader\n"
+	"$alphatest" 1
+	"$nocull" 1
+	"$phong" "1"
+	"$phongboost" "0.25"
+	"$phongexponent" 10
+	"$phongalbedotint" "1"								
+	"$phongfresnelranges"	"[.1 2.5 1]"
+
+               "$lightwarptexture" "th30\signalis\shader\lightwarpshader"
+	"$ambientocclusion" 1
+}

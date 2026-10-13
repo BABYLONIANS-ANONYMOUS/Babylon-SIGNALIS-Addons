@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "shootnstar\signalis\shared\Ammo10mm"
+	
+	"$nocull" 1
+
+               "$bumpmap" "th30\signalis\shader\n"
+
+               "$lightwarptexture" "th30\signalis\shader\lightwarpshader"
+	
+	"$ambientocclusion" 1
+
+	"$model" 1
+}

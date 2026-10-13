@@ -1,0 +1,21 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "th30\signalis\shared\Ammo12g_bl"
+	
+	"$nocull" 1
+
+               "$bumpmap" "th30\signalis\shader\n"
+
+               "$lightwarptexture" "th30\signalis\shader\lightwarpshader"
+	
+	"$ambientocclusion" 1
+
+	"$model" 1
+
+                   $emissiveblendenabled    1 
+ 	   $emissiveblendtexture    "th30\signalis\shader\White" 
+ 	   $emissiveblendbasetexture    "th30\signalis\shared\Ammo12g_bl"
+ 	   $emissiveblendtint    "[1 1 1]" 
+ 	   $emissiveblendstrength    ".075" 
+ 	   $emissiveblendscrollvector    "[0 0 0]" 
+}

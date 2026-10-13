@@ -1,0 +1,41 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "shootnstar\signalis\weapons\shield\shield_main"
+	
+	"$nocull" 1
+
+	"$rimlight" "0"
+	"$rimlightexponent" "33"
+	"$rimlightboost" "2"
+	"$rimmask" "1"
+
+	"$translucent"					"1"
+
+               "$lightwarptexture" "th30\signalis\shader\lightwarpshader"
+	   
+	"$phongwarptexture"                "models/weapons/arc9/uplp/phongwarp"
+
+    "$bumpmap" "models/weapons/arc9/uplp/nrm"
+    "$phongexponenttexture" "models/weapons/arc9/uplp/exp"
+
+    "$phong" "1"
+    "$phongboost" "15"
+    "$phongalbedoboost" "45"
+    "$phongfresnelranges" "[0.32 0.72 0.99]"
+	
+    "$normalmapalphaenvmapmask" "1"
+    "$envmap" "env_cubemap"
+    "$envmaptint" "[ .13 .13 .13 ]"
+    "$envmapfresnel" ".25"
+    "$envmapcoefficient"		"[0.39 0.39 0.39]"
+
+    "Proxies"
+    {
+        "Arc9EnvMapTint"
+        {
+            "specularity" "0.25"             //0.25, 0.5, 0.75, 1
+            "min" "0"
+            "max" "0.08"                       //change this if too bright in game
+        }
+    }
+}
