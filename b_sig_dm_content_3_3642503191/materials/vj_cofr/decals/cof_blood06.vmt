@@ -1,0 +1,9 @@
+"DecalModulate"
+{
+    "$basetexture" "vj_cofr/decals/cof_blood06"
+    "$translucent" "1"
+    "$decal" "1"
+    "$size" "256 256"
+    "$decalscale" "0.07"
+}
+

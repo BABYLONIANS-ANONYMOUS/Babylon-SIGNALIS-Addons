@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/vj_cofr/cof/weapons/m16/receiver1"
+    "$nodecal" "1"
+}

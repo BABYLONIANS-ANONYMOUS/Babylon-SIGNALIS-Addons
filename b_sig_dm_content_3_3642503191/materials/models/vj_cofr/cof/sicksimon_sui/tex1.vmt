@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/vj_cofr/cof/sicksimon/tex1"
+    "$alphatest" "1"
+    "$nodecal" "1"
+}

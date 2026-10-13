@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+    "$basetexture" "vj_cofr/decals/shot3"
+    "$translucent" "1"
+    //"$decalscale" "0.50"
+    "$decal" "1"
+}

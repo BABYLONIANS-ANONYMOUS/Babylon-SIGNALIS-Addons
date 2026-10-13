@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+    "$basetexture" "vj_cofr/decals/smscorch2"
+    "$translucent" "1"
+    "$decalscale" "0.75"
+    "$decal" "1"
+}
