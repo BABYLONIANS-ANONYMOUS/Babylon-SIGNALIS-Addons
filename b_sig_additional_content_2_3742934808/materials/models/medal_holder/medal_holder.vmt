@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\medal_holder\medal_holder"
+	"$bumpmap" "models\medal_holder\medal_holder_n"
+	"$ambientocclusion" 1
+	"$AmbientOcclColor" "[.4 .4 .4]" Default 0.33, 0.33, 0.33
+	"$AmbientOcclTexture" "models\medal_holder\medal_holder_ao"  // Ambient occlusion in RGB, A unused
+
+
+}
