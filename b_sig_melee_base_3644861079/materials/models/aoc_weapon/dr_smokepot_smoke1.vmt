@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	"$translucent" 1
+	"$baseTexture" "models\aoc_weapon/dr_smokepot_smoke1"
+
+	 Proxies 
+      	 { 
+        	 AnimatedTexture 
+         	{ 
+            	animatedTextureVar $basetexture 
+           	animatedTextureFrameNumVar $frame 
+           	animatedTextureFrameRate 3
+         	}
+  	 } 
+}

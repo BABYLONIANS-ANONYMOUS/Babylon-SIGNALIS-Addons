@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\aoc_siege/bal_wood"
+	"$bumpmap" "models\aoc_siege/bal_wood_nm"
+}

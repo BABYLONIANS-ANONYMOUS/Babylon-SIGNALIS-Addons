@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\aoc_siege/catapult2"
+	"$bumpmap" "models\aoc_siege/catapult2_nm"
+}

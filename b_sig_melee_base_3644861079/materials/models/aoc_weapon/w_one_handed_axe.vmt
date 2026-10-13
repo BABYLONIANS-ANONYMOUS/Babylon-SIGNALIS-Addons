@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/aoc_weapon/w_one_handed_axe"
+	"$bumpmap" "models/aoc_weapon/w_one_handed_axe_nrm"
+	"$surfaceprop" "Metal"
+}

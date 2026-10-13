@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$basetexture" "hud/killicons/weapons_sword01_shield"
+ 	"$ignorez"		1
+	"$translucent" 1
+}

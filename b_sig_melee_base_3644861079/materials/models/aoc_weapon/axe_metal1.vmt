@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+	
+	"$baseTexture" "models\aoc_weapon/axe_metal1"
+	"$surfaceprop" "metal"
+	"$bumpmap" "models\aoc_weapon/axe_metal_nm1"
+	"$model" 1
+
+
+	"$phong" "1"
+	"$phongexponent" "10"
+	"$phongboost" "1"
+	"$phongfresnelranges" "[1 3 6]"
+	"$phongalbedotint" "1"
+
+}
+

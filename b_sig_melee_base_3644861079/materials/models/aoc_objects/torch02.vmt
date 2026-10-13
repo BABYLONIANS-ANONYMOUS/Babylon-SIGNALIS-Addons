@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\AoC_objects/torch02"
+	"$surfaceprop" "METAL"
+	"%keywords" "AoC"
+}

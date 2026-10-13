@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/fklr_hair/fklr_hair"
+	"$nocull" 1
+}

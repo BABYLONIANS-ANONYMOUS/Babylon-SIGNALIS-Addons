@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\AoC_Weapon/mace_wood"
+	"$bumpmap"   "models\AoC_Weapon/mace_wood_nm"
+	"$surfaceprop" "wood"
+	"$model" 1
+	"$phong" "1"
+	"$phongexponent" "30"
+	"$phongboost" "6"	
+	"$phongfresnelranges"	"[0.05 0.5 1]"
+	"$halflambert" 1
+}

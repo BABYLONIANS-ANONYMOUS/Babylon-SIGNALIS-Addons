@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\aoc_ammo/supplie chest4"
+	"$bumpmap" "models\aoc_ammo/supplie chest4_norm"
+}

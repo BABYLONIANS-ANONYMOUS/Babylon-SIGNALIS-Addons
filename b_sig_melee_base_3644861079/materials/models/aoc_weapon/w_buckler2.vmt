@@ -1,0 +1,11 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/aoc_weapon/w_buckler2"
+	"$bumpmap" "models/aoc_weapon/w_buckler2_norm"
+	"$surfaceprop" "MetalPanel"
+	"$phong" "1"
+	"$phongexponent" "10"
+	"$phongboost" "1"
+	"$phongfresnelranges" "[1 3 6]"
+	"$phongalbedotint" "1"
+}
