@@ -1,0 +1,27 @@
+patch
+{
+	include "materials/eternalis/models/currency/patch/currency_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/currency/currency"
+		$bumpmap "eternalis/models/currency/currency_n"
+
+		$detail "eternalis/models/currency/detail/currency_detail"
+		$detailscale 1
+		$detailblendfactor 0.5
+		$detailblendmode 0
+
+		$phong "1"
+		$phongexponent "10"
+		$phongboost "20"
+		$phongfresnelranges    "[-1 4 0]"
+	
+		$phongwarptexture  "eternalis/models/currency/iridescence/rainbow_blocky"
+		$phongexponenttexture "eternalis/models/currency/currency_n"
+		
+		$phongalbedotint "10"
+		$phongalbedoboost 250
+	}
+}
+
+

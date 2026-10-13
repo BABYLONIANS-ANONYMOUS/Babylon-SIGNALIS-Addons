@@ -1,0 +1,10 @@
+vertexlitgeneric
+{
+	$halflambert 1
+	$nocull 1
+	$model 1
+	$ambientocclusion 1
+	
+              	$lightwarptexture "eternalis/models/shaders/lightwarps/darkgrey"	
+}	
+
