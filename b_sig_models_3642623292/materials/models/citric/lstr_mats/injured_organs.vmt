@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/citric/LSTR_mats/injured_organs"
+	$nocull 1
+}

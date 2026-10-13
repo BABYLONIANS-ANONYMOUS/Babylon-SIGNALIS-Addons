@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "maps/rp_station25/vertexlitgeneric/main/floordoorthing"
+	  $decal 1
+         	  $decalscale 0.25
+	"$translucent" 1
+}

@@ -1,0 +1,19 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\signalis\characters\STAR\STAR_body"
+
+               "$bumpmap" "models\signalis\characters\shared\n"
+
+               "$lightwarptexture" "models\signalis\characters\shared\lightwarpshader"
+	
+	"$ambientocclusion" 1
+
+	"$model" 1
+
+                   $emissiveblendenabled    1 
+ 	   $emissiveblendtexture    "models\signalis\characters\shared\White" 
+ 	   $emissiveblendbasetexture    "models\signalis\characters\STAR\STAR_body"
+ 	   $emissiveblendtint    "[1 1 1]" 
+ 	   $emissiveblendstrength    ".075" 
+ 	   $emissiveblendscrollvector    "[0 0 0]" 
+}

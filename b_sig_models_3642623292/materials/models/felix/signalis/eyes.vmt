@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/Felix/signalis/Eyes"
+
+	"$model" 1
+
+                 $translucent 1
+}

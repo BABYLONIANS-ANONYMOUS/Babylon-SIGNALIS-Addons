@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+	$basetexture "models/voxaid/kolibri/KLBR_armor"
+
+	$surfaceprop Metal
+
+}

@@ -1,0 +1,5 @@
+VertexlitGeneric
+{
+	$basetexture "models/REPLIKA/lstr/normal_armor"
+	$nocull 1
+}

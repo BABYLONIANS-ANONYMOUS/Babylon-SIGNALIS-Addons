@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/female/KLBR_body"
+
+
+	$surfaceprop Metal
+
+
+}

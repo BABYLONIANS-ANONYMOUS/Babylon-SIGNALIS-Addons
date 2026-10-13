@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/kncr/Kranichbody"
+	"$nocull" 1
+	"$detail" "pacagma/signalis/kncr/Kranichbody_e"
+	"$detailscale" "1"
+	"$detailblendfactor" "0.8"
+	"$detailblendmode" "5"
+}

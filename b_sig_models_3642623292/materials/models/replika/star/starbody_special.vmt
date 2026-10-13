@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "models/REPLIKA/star/starbody_special"
+	$surfaceprop Metal
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/qubec/kasr/Arar"
+	"$nocull" 1
+}

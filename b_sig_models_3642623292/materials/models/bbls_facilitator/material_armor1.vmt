@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/bbls_facilitator/material_armor1"
+	$nocull 1
+}
+

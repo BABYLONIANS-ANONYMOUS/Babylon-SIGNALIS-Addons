@@ -1,0 +1,7 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "pinky/signalis/Kapellan/IsaMaterial"
+	"$AlphaTest" "1"
+	"$alphatestreference" "0.5"
+	"$translucent" "1"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "maps/rp_station25/vertexlitgeneric/main/greyFloor2"
+	"$surfaceprop" "Tile"
+	
+}

@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "pinky/signalis/empire_soldier/soldier_armor"
+	"$nocull" "1"
+}

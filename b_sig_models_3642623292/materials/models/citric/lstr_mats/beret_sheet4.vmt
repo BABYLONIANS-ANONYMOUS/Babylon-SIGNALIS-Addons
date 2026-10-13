@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/citric/LSTR_mats/beret_sheet4"
+	"$basealphaenvmapmask" 1
+	"$halflambert" 1
+	"$nocull" 1
+}

@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "maps/rp_station25/vertexlitgeneric/main/monitors"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$surfaceprop" "Glass"
+}

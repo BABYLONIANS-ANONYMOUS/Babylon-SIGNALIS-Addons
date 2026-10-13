@@ -1,0 +1,11 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "models/bbls_shbr/helmtex"
+ 	"$halflambert"		"1"
+
+	"$phong"			"1"
+	"$phongboost"		"1"
+	"$phongfresnelranges"	"[0.05 0.05 0.05]"
+	"$phongexponent"		"10"
+	"$phongalbedotint"		"1"
+}

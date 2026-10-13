@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/voxaid/Ulrike/material_armor1"
+	$nocull 1
+}
+

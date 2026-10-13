@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	   "$basetexture" "models/fgestalt/german_gear"
+	//"$bumpmap" "models/fgestalt/german_gear_normal"	
+}

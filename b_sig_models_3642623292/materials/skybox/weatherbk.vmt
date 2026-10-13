@@ -1,0 +1,7 @@
+UnlitGeneric
+{
+	$basetexture "skybox/weatherbk"
+
+	$ignorez 1
+	$nofog 1
+}

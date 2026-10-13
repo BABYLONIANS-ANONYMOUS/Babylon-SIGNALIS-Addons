@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "pinky\signalis\Kapellan/normal_armor"
+	$nocull 1
+}

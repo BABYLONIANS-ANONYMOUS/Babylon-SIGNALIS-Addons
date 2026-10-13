@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	$basetexture "models/voxaid/star/elster_hat"
+	"$nocull" 1
+}

@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/psou_lstr/kohk_lstr"
+	$nocull 1
+}

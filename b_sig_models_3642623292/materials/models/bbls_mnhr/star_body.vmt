@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "models/bbls_mnhr/stcr_body"
+	$surfaceprop Metal
+}

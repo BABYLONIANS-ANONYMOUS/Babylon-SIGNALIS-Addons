@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/revolver/revolver"
+	"$nocull" 1
+	"$detail" "pacagma/signalis/revolver/revolver_e"
+	"$detailscale" "1"
+	"$detailblendfactor" "0.8"
+	"$detailblendmode" "5"
+}

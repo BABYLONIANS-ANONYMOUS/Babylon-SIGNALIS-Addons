@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/psou_lstr/normal_armor_white"
+	$nocull 1
+}

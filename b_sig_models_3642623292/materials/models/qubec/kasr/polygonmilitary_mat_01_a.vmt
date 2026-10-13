@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/qubec/kasr/PolygonMilitary_Texture_04_A2"
+	"$nocull" 1
+}

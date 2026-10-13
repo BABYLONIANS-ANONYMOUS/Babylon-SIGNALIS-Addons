@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\citric\adlr_mats\armor_white"
+	$nocull 1
+}

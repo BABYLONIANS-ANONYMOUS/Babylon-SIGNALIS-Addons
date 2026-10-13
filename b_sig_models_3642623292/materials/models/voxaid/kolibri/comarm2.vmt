@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+	$basetexture "models/voxaid/kolibri/comarm2"
+
+
+	$surfaceprop Metal
+
+
+}

@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "models/REPLIKA/arar/helmeddead"
+	$nocull 1
+}

@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"	"pinky\signalis\649\k480_d"
+	"$bumpmap"	"pinky\signalis\649\k480_n"
+	//"$color2"	"[.95 .95 .95]"
+	"$halflambert" "1"
+
+	//"$phongexponenttexture"	"pinky\signalis\649\rhino_s"
+	"$phongexponent" "5"
+	"$phongtint" "[1 .95 .85]"	
+	"$phongalbedotint" 1
+	"$phong" "1"
+	"$phongboost"	"1"
+	"$phongfresnelranges"	"[.75 1.15 1.5]"
+}

@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/citric/male_mats/klbr_body"
+
+
+	$surfaceprop Metal
+
+
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/stuff/shop_text"
+	"$surfaceprop" "metal"
+	"$selfillum" "1"
+}

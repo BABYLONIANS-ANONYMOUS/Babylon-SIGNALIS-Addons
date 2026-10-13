@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "signalis/pinky/ocelot/ocelot_body_imperial_no_medals"
+	$nocull 1
+}

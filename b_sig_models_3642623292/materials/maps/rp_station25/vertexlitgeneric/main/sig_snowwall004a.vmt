@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "maps/rp_station25/vertexlitgeneric/main/sig_snowwall004a"
+	"$surfaceprop" "Snow"
+}

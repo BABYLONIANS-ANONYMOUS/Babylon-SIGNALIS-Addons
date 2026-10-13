@@ -1,0 +1,45 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\Richter\bb_helmet"
+	"$bumpmap" "models\Richter\bb_helmet_normal_shared"
+
+
+	"$color2""[0.2 0.2 0.2]"
+	$additive 1
+
+
+	//"$blendTintByBaseAlpha"	"1"
+
+	//$nocull 1
+	$normalmapalphaenvmapmask 1				
+	"$envmaptint" "[0.2 .2 .2]"				
+ 	"$envmapFresnel"  "[1.4] "
+
+
+	"$phong" "1"						
+	"$phongboost"	"0.2"
+	//"$phongexponent" 8
+	"$phongexponenttexture" "models\Richter\green"
+	"$phongwarptexture"		"models\Richter\phongwarp_metal2"
+	$lightwarptexture "models\Richter\lightwarp_elchulus"
+
+	"$phongfresnelranges"	"[0.76 0.921 1.25]"
+
+
+	"$phongtint" 			"[0.77 0.8 1]"
+	"$PhongAlbedoTint" "1"
+
+	"$rimlight" "1"
+	"$rimlightexponent" "6"
+	"$rimlightboost" "0.001"
+	"$rimmask" "1"
+
+
+	//"$detail" "models\bln\pilot\putin\detail_leather"
+	$detailscale 18
+	$detailblendfactor 1
+	$detailblendmode 0
+
+}
+
+

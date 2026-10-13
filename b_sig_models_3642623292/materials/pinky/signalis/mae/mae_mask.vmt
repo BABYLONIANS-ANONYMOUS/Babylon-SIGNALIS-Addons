@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+	$basetexture "pinky/signalis/mae/mae_mask"
+
+	$surfaceprop Metal
+
+}

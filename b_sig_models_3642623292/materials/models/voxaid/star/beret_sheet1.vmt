@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/voxaid/star/beret_sheet1"
+	"$basealphaenvmapmask" 1
+	"$halflambert" 1
+	"$nocull" 1
+}

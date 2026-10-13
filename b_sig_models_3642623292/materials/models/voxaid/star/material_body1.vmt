@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	$basetexture "models/voxaid/star/STARbody1"
+	$surfaceprop Metal
+}
+

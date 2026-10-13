@@ -1,0 +1,5 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "models/signalis_port/elster/elster_texture"
+	$nocull 1
+}

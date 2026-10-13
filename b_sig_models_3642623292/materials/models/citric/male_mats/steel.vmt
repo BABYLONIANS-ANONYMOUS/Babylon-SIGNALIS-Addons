@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/citric/male_mats/steel"
+	"$bumpmap" "models/citric/male_mats/steel_normal"
+}

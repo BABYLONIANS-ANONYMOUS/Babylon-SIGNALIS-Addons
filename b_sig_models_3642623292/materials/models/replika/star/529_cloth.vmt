@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/REPLIKA/star/529_CLOTH"
+	"$nocull" "1"
+}

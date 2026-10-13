@@ -1,0 +1,5 @@
+VertexlitGeneric
+{
+	$basetexture "models/REPLIKA/lstr/ava_backpack"
+	$nocull 1
+}

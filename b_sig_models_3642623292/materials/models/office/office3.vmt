@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/office/Office3"
+        "$surfaceprop" "Metal"
+}

@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/bbls_stcr/poncho"
+	"$nocull" "1"
+	"$halflambert" 1
+}

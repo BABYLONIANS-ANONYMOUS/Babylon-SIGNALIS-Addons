@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/ration/RFN"
+	"$nocull" "1"
+}

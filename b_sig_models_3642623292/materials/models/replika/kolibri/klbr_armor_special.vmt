@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+	$basetexture "models/REPLIKA/kolibri/klbr_armor_special"
+
+
+	$surfaceprop Metal
+
+
+}

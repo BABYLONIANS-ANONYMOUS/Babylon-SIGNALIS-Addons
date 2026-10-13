@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\citric\male_mats\armor_geshtalt"
+	$nocull 1
+}

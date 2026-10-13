@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/fklr/Falke"
+	"$nocull" 1
+	"$detail" "pacagma/signalis/fklr/Falke_e"
+	"$detailscale" "1"
+	"$detailblendfactor" "0.8"
+	"$detailblendmode" "5"
+}

@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "models/voxaid/arar/ARAR_helmet"
+	$nocull 1
+}

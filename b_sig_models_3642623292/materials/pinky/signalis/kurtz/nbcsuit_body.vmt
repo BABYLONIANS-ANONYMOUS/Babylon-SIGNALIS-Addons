@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "pinky/signalis/kurtz/NBCsuit_body"
+	$nocull 1
+}

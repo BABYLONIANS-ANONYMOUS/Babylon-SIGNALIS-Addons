@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/psou_lstr/armor_salvaging_body"
+	$nocull 1
+}

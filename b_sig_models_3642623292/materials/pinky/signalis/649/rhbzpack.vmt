@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "pinky\signalis\649/rhbzpack"
+	$nocull 1
+}

@@ -1,0 +1,22 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/Felix/signalis/Head"
+	
+	"$bumpmap" "models/Felix/signalis/n"
+
+	"$ambientocclusion" 1
+
+	"$model" 1
+
+                 $nocull 1
+                 
+	"$phong" "1"
+	"$phongboost"	"2" 
+	"$phongalbedotint" "1"
+	"$phongexponent" "20"
+	"$phongtint" "[.3 .2 .2]"
+
+	$phongfresnelranges	"[0.05 0.5 1]"
+
+	///"$lightwarptexture" "models\Felix\SIGNALIS\Port\lightwarpshader"
+}

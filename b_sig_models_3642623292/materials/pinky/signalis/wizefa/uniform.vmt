@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "pinky\signalis\wizefa\uniform"
+	$nocull 1
+}

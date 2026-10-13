@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	   "$basetexture" "models/bbls_stcr/german_gear"
+	//"$bumpmap" "models/bbls_stcr/german_gear_normal"	
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/kncr/Kranichbody"
+	"$nocull" 1
+}

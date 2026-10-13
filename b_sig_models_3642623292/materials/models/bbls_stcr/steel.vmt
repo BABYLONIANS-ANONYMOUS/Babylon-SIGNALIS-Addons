@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/bbls_stcr/steel"
+	"$bumpmap" "models/bbls_stcr/steel_normal"
+}

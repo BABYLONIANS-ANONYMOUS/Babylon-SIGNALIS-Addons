@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+	$basetexture "models/bbls_klbr/klbr_mask"
+
+
+	$surfaceprop Metal
+
+
+}

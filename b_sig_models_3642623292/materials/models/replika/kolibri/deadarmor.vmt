@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+	$basetexture "models/REPLIKA/kolibri/deadarmor"
+
+	$surfaceprop Metal
+
+}

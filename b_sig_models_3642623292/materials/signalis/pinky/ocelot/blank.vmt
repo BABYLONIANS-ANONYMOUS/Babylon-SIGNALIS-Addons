@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "signalis/pinky/ocelot\blank"
+
+                 "$alpha" 0
+				 "$translucent" 1
+}

@@ -1,0 +1,19 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"	"pinky\signalis\649\barrel_d"
+	"$bumpmap"	"pinky\signalis\649\barrel_n"
+	//"$color2"	"[.95 .95 .95]"
+	"$halflambert" "1"
+
+	//"$phongexponenttexture"	"pinky\signalis\649\barrel_s"
+	"$phongexponent" "30"
+	"$phongalbedotint" 1
+	"$phong" "1"
+	"$phongboost"	"1"
+	"$phongfresnelranges"	"[.75 1.15 1.5]"
+
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask"	"1"
+	"$envmaptint"	"[.1 .1 .1]"
+	"$envmapfresnel"	"1.7"
+}

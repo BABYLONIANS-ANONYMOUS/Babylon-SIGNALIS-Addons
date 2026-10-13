@@ -1,0 +1,6 @@
+"vertexlitgeneric"
+{
+	// MAIN SETTINGS
+	$baseTexture 				"pinky\signalis\649\glow_d"
+	$selfillum 					1
+}

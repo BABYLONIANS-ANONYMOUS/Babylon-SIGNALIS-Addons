@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "maps/rp_station25/vertexlitgeneric/sub/vent"
+        "$surfaceprop" "metal"
+	"$alphatest" "1"
+}

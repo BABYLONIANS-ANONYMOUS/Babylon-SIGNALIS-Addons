@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "maps/rp_station25/vertexlitgeneric/sub/Door_classic_green"
+        "$surfaceprop" "Metal"
+}

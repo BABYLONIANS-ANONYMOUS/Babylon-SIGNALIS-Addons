@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/fgestalt/KLBR_body"
+
+
+	$surfaceprop Metal
+
+
+}

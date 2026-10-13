@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/REPLIKA/alkr/WEB"
+	"$translucent" "1"
+
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/qubec/kasr/STCR_armor_plate2"
+	"$nocull" 1
+}

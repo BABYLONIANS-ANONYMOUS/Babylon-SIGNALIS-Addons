@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/ariane/Ariane"
+	"$nocull" 1
+}

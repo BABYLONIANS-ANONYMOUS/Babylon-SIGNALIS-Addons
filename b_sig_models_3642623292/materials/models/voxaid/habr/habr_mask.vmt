@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/voxaid/habr/HABR_Mask"
+	$nocull 1
+}

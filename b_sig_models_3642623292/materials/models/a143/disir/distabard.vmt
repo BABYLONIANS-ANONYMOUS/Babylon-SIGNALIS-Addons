@@ -1,0 +1,12 @@
+VertexLitGeneric
+{
+	$nocull 1
+	$basetexture "models/a143/disir/distabard"
+	$normalmapalphaenvmapmask 1
+	$envmaptint "[1 1 1]"
+	$envmapfresnel 0.34
+	$envmaplightscaleminmax "[0 1]"
+	$envmapanisotropy 1
+	$envmapanisotropyscale 0.05
+	$surfaceprop Metal
+}

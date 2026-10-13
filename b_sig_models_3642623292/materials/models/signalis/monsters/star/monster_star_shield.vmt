@@ -1,0 +1,19 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\signalis\monsters\STAR\monster_star_shield"
+
+    "$bumpmap" "models\signalis\monsters\STAR\n"
+
+    "$lightwarptexture" "models\signalis\monsters\STAR\lightwarpshader"
+	
+	"$ambientocclusion" 1
+	
+	"$nocull" 1
+
+                 $translucent 1
+	
+	"$alphatest" 0
+
+	"$model" 1
+
+}

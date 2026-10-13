@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/qubec/kasr/LSTREyesLeft"
+	"$nocull" 1
+	"$alphatest" 1
+}

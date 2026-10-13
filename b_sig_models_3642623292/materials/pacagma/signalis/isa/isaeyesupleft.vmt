@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/isa/IsaEyesUpLeft"
+	"$alphatest" 1
+	"$nocull" 1
+}

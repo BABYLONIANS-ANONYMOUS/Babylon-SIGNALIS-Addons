@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/lstr/LSTREyesDownRight"
+	"$nocull" 1
+	"$translucent" 1
+}

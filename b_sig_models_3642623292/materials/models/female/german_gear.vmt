@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	   "$basetexture" "models/female/german_gear"
+	//"$bumpmap" "models/female/german_gear_normal"	
+}

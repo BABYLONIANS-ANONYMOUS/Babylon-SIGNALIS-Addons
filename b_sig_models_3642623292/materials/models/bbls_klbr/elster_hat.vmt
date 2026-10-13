@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	$basetexture "models/bbls_klbr/elster_hat"
+	"$nocull" 1
+}

@@ -1,0 +1,42 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\Richter/BB_Helmet"
+	"$bumpmap" "models\Richter/BB_Helmet_Normal_Shared"
+
+
+	"$color2""[0.4 0.4 0.4]"
+
+
+	//"$blendTintByBaseAlpha"	"1"
+
+	//$nocull 1
+	$normalmapalphaenvmapmask 1					
+	"$envmaptint" "[0.2 .2 .2]"				
+ 	"$envmapFresnel"  "[1.4] "
+
+
+	"$phong" "1"						
+	"$phongboost"	"0.3"
+	//"$phongexponent" 8
+	"$phongexponenttexture" "models\Richter/Green"
+	"$phongwarptexture"		"models\Richter/pw_polished"
+	$lightwarptexture "models\Richter/lightwarp_elchulus"
+
+	"$phongfresnelranges"	"[0.76 0.921 1.25]"
+	"$phongtint" 			"[0.7 0.8 1]"
+	"$PhongAlbedoTint" "1"
+
+	"$rimlight" "1"
+	"$rimlightexponent" "6"
+	"$rimlightboost" "0.001"
+	"$rimmask" "1"
+
+
+	//"$detail" "models/gary/commission/starwars/dion/detail_leather"
+	$detailscale 18
+	$detailblendfactor 1
+	$detailblendmode 0
+
+}
+
+

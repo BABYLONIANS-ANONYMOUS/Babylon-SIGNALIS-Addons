@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/qubec/kasr/Adlerbrows"
+	"$nocull" 1
+	"$translucent" 1
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/Big_tube/Tubes"
+	"$selfillum" "1"
+	"$selfillummask" "models/Big_tube/mask"
+}

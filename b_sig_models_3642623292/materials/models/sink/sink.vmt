@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/sink/sink"
+	"$surfaceprop" "Metal"
+}

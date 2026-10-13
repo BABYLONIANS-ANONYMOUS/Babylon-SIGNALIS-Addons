@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/voxaid/star/steel"
+	"$bumpmap" "models/voxaid/star/steel_normal"
+}

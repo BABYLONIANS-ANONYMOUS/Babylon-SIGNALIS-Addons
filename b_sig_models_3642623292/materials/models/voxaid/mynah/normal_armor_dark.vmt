@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\voxaid\mynah/normal_armor_dark"
+	$nocull 1
+}

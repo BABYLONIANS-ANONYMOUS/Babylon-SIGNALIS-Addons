@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pinky/signalis/sorrow/Sorrow_Body_Tear"
+	"$nocull" "1"
+}

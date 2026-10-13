@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "pinky/signalis/wizefa/normal_armor_geshtalt"
+	$nocull 1
+}

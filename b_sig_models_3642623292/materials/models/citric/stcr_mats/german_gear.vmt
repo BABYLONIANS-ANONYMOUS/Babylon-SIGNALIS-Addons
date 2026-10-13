@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	   "$basetexture" "models/citric/STCR_mats/german_gear"
+	//"$bumpmap" "models/citric/STCR_mats/german_gear_normal"	
+}
