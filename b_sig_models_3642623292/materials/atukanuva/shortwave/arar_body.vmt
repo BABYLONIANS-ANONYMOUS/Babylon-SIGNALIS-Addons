@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "atukanuva/shortwave/arar_body"
+	$nocull 1
+}

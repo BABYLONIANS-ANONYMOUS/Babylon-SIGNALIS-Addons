@@ -1,7 +1,0 @@
-"VertexLitGeneric"
-{
-	"$basetexture" "models\signalis\characters\shared\blank"
-
-                 "$alpha" 0
-				 "$translucent" 1
-}

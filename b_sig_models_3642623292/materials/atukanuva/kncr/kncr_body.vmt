@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "atukanuva/kncr/kncr_body"
+	$nocull 1
+}

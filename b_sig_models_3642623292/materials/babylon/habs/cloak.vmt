@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "babylon/habs/cloak"
+	$nocull 1
+}

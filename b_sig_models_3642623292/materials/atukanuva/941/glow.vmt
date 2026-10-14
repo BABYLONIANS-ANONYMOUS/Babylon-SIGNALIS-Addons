@@ -1,0 +1,6 @@
+"vertexlitgeneric"
+{
+	// MAIN SETTINGS
+	$baseTexture 				"atukanuva\941\glow_d"
+	$selfillum 					1
+}
