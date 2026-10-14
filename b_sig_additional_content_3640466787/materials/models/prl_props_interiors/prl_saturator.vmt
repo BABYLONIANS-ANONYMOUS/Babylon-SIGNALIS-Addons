@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "Models/prl_props_interiors/prl_saturator"
+	"$surfaceprop" "metal"
+	"$selfillum" "1" 
+                 $selfillummask "models/prl_props_interiors/prl_saturator_selfillum"
+
+	
+    
+
+}
+
+

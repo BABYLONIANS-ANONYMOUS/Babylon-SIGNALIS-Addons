@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "Models/prl_props_c17/prl_frania"
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask" 1
+	
+}
+
+

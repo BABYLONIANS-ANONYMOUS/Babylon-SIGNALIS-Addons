@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/prl_props_combine/prl_odra_hdd"
+	"$surfaceprop" "metal"
+                "$translucent" 1
+
+	
+	
+	
+}

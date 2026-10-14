@@ -1,0 +1,20 @@
+// envmaptint_fix
+"VertexLitGeneric"
+{
+	//"$baseTexture" "Models/prl_Combine_Room/prl_breencast_body"
+	//"$surfaceprop" "metal"
+	//"$envmap" "Environment Maps/envmapcombine"
+	//"$envmap" "env_cubemap"
+	//"$envmaptint" "[ .04 .04 .04 ]"
+
+	"$baseTexture" "Models/prl_Combine_Room/prl_breencast_body"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ .56 .67 .75 ]"
+
+
+}
+

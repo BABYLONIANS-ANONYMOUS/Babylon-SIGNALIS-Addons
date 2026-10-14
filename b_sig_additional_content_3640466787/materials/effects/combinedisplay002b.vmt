@@ -1,0 +1,33 @@
+"Unlittwotexture"
+//"VertexlitGeneric"
+{
+	"$model" "1"
+	"$basetexture" "effects/combinedisplay002b"
+	"$surfaceprop" "glass"
+	"$texture2"	"dev/dev_scanline"
+	"$selfillum" "1"
+	"$mod2x" "1"
+//	"$additive" "1"
+
+	"Proxies"
+	{
+
+		"Sine"
+		{
+			"resultVar" "$color[1]"
+			"sineperiod" 1
+			"sinemin" .2
+			"sinemax" 2
+		}
+
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" 1
+			"texturescrollangle" -90
+		}
+
+
+	}
+
+}

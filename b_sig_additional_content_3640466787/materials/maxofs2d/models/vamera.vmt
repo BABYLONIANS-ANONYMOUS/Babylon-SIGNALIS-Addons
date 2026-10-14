@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	$basetexture "MaxOfS2D\models\vamera"
+	$bumpmap "MaxOfS2D\models\vamera_nrm"
+	
+}

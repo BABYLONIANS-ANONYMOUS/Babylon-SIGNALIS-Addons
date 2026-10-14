@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/prl_props_combine/prl_odra_jc"
+	"$surfaceprop" "metal"
+	"$selfillum" "1" 
+                 $selfillummask "models/prl_props_combine/prl_odra_jc_selfillum"
+
+
+	
+	
+	
+}

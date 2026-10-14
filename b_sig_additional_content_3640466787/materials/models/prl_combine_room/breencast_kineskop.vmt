@@ -1,0 +1,21 @@
+"MonitorScreen"
+{
+	"$basetexture" "_rt_Camera"
+	"%tooltexture" "dev/dev_monitor"
+	"$surfaceprop" "glass"
+	"$texture2" "dev/dev_scanline"
+	"$saturation" "0"
+	"$envmap" "env_cubemap"
+	//"$contrast" "1"
+	"$tint" "[5 5 5]"
+
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" 1
+			"texturescrollangle" -90
+		}
+	}
+}

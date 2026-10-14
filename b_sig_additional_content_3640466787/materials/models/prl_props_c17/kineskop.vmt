@@ -1,0 +1,8 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/prl_props_c17/kineskop"
+                "$surfaceprop" "metal"
+                "$translucent" 1
+                "$nodecal" 1
+
+}

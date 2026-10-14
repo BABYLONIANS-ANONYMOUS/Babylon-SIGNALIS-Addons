@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/prl_props_combine/prl_helios_intmon_display_off"
+	"$selfillum" "1"
+}
