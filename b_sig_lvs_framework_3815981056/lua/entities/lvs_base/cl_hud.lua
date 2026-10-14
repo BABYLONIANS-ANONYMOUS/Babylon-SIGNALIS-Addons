@@ -1,19 +1,19 @@
 
-LVS:AddHudEditor( "VehicleHealth", 10, ScrH() - 85,  220, 75, 220, 75, "VEHICLE HEALTH", 
-	function( self, vehicle, X, Y, W, H, ScrX, ScrY, ply )
-		if not vehicle.LVSHudPaintVehicleHealth then return end
+if LVS and isfunction( LVS.AddHudEditor ) then
+    LVS:AddHudEditor( "VehicleHealth", 10, ScrH() - 85, 220, 75, 220, 75, "VEHICLE HEALTH",
+        function( self, vehicle, X, Y, W, H, ScrX, ScrY, ply )
+            if not vehicle.LVSHudPaintVehicleHealth then return end
+            vehicle:LVSHudPaintVehicleHealth( X, Y, W, H, ScrX, ScrY, ply )
+        end
+    )
 
-		vehicle:LVSHudPaintVehicleHealth( X, Y, W, H, ScrX, ScrY, ply )
-	end
-)
-
-LVS:AddHudEditor( "VehicleInfo", ScrW() - 460, ScrH() - 85,  220, 75, 220, 75, "VEHICLE INFORMATION", 
-	function( self, vehicle, X, Y, W, H, ScrX, ScrY, ply )
-		if not vehicle.LVSHudPaintInfoText then return end
-
-		vehicle:LVSHudPaintInfoText( X, Y, W, H, ScrX, ScrY, ply )
-	end
-)
+    LVS:AddHudEditor( "VehicleInfo", ScrW() - 460, ScrH() - 85, 220, 75, 220, 75, "VEHICLE INFORMATION",
+        function( self, vehicle, X, Y, W, H, ScrX, ScrY, ply )
+            if not vehicle.LVSHudPaintInfoText then return end
+            vehicle:LVSHudPaintInfoText( X, Y, W, H, ScrX, ScrY, ply )
+        end
+    )
+end
 
 function ENT:LVSHudPaintVehicleHealth( X, Y, W, H, ScrX, ScrY, ply )
 	draw.DrawText( "HEALTH ", "LVS_FONT", X + 102, Y + 35, color_white, TEXT_ALIGN_RIGHT )
