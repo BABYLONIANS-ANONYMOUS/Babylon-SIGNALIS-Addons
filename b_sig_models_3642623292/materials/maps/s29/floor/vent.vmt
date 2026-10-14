@@ -1,6 +1,0 @@
-"LightmappedGeneric"
-{
-	"$basetexture" "maps/s29/floor/vent"
-        "$surfaceprop" "metal"
-	"$alphatest" "1"
-}
