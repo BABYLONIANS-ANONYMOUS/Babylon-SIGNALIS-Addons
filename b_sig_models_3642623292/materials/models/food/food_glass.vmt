@@ -1,6 +1,0 @@
-"VertexLitGeneric"
-{
-	"$basetexture" "models/food/food_glass"
-	"$surfaceprop" "glass"
-	"$translucent" "1"
-}
