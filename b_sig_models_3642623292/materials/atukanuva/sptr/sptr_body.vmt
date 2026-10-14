@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "atukanuva/sptr/SPTR_body"
+	$nocull 1
+}

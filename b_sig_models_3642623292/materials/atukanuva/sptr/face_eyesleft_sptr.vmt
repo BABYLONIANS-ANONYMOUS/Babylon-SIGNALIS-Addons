@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "atukanuva/sptr/Face_EyesLeft_SPTR"
+	"$nocull" 1
+	"$alphatest" 1
+}

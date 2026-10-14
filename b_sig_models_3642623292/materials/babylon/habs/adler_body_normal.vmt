@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "babylon/habs/adler_body_normal"
+	$nocull 1
+}

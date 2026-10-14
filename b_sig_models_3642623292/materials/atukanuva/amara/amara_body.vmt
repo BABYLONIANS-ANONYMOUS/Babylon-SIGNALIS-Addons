@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "atukanuva\amara\amara_body"
+	$nocull 1
+}

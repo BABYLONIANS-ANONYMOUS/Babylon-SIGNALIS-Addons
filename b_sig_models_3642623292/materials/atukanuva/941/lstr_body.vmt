@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "atukanuva\941\LSTR_body"
+	$nocull 1
+}
