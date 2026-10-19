@@ -1,0 +1,9 @@
+
+"VertexLitGeneric"
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "Models/prl_props_junk/prl_proszek_e"
+	"$surfaceprop" "cardboard"
+	"$nodecal" 1
+}
+

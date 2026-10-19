@@ -1,7 +1,0 @@
-"UnlitGeneric"
-{
-	"$basetexture" "vgui/hud/tfa_cold_war_walther_mpl"
-	"$translucent" 1
-	"$vertexalpha" 1
-	"$vertexcolor" 1
-}

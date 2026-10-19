@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/prl_props_c17/prl_cashregister"
+	"$envmap" "env_cubemap"
+
+}
+
+

@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$baseTexture" "models\weapons/w_physics/nodraw"
+                "$no_draw" "1"
+}

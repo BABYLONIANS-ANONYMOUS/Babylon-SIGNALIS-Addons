@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/prl_props_lab/prl_radiofront"
+	"$selfillum" "1" 
+                 $selfillummask "models/prl_props_lab/prl_radiofront_selfillum"
+
+}

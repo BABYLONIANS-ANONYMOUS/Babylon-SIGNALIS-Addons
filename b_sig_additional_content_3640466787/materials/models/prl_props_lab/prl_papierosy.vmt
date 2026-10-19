@@ -1,0 +1,7 @@
+
+"VertexLitGeneric"
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "Models/prl_props_lab/prl_papierosy"
+	"$surfaceprop" "cardboard"
+}

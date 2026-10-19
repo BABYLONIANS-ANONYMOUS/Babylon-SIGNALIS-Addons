@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/prl_props_wasteland/prl_instrybutor_cpn_glass"
+	"$surfaceprop" "metal"
+                "$translucent" 1
+
+	
+	
+	
+}

@@ -1,0 +1,22 @@
+
+"VertexLitGeneric"
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "Models/prl_props_junk/prl_soda_large"
+                "$surfaceprop" "glass"
+                "$translucent" 1
+                "$nodecal" 1
+
+"Proxies" 
+     	{ 
+               "EntityRandom" 
+                                { 
+                                "scale" "5" 
+                                "resultVar" "$frame" 
+                                 } 
+       }
+
+
+	
+}
+
