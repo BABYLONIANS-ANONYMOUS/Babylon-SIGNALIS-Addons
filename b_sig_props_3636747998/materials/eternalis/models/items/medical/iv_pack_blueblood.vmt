@@ -1,0 +1,12 @@
+patch
+{
+	include "materials/eternalis/models/items/medical/patch/medical_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/items/medical/iv_pack_liquidbase"
+		$translucent 0
+		$nocull 0
+
+		$color2 "{0 50 80}"
+	}
+}

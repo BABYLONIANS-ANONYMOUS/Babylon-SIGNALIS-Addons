@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/door/door_pneumaG"
+	"$surfaceprop" "Metal"
+	"$translucent" "1"
+}

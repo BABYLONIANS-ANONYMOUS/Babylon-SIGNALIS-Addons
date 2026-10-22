@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/window_ceil_glass/glass"
+	"$translucent" 1
+}

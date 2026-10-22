@@ -1,0 +1,7 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/main_window_texture/glass_dirt"
+//	"$alphatest" 1
+	"$nocull" 1
+	"$translucent" 1
+}

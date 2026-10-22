@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "signalis/terminals"
+	"$bumpmap" "signalis/terminalsbump"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$surfaceprop" "Metal"
+}

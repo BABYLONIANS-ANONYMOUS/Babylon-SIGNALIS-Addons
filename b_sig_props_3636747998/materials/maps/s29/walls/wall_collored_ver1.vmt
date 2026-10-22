@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "maps/s29/Walls/WALL_COLLORED_VER1"
+        "$surfaceprop" "concrete"
+}

@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/stuff/stuff"
+	"$surfaceprop" "metal"
+	"$selfillum" "1"
+	"$selfillummask" "models/stuff/mask"
+}

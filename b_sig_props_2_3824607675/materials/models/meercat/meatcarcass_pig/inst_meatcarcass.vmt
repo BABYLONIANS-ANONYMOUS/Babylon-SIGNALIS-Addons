@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/meatcarcass_pig/inst_meatcarcass"
+	"$nocull" 1
+}

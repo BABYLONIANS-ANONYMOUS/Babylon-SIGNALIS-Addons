@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/grass_blocks/grass2"
+	"$nocull" 1
+}

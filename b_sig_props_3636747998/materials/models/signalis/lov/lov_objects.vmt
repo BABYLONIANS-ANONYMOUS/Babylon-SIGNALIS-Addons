@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/Signalis/LOV/LOV_Objects"
+	"$nocull" 1
+}

@@ -1,0 +1,8 @@
+ VertexlitGeneric
+{
+	$baseTexture models\props\army\glowstick_green
+	$selfillum 1
+	$model 1
+
+
+}

@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/window_ceil_small/window_ceil_small"
+	"$nocull" 1
+}

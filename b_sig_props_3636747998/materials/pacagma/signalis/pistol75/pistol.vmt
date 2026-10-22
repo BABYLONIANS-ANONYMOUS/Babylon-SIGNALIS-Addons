@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/pistol75/pistol"
+	"$nocull" 1
+}

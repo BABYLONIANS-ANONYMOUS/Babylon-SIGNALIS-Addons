@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/shower_desinfetion/shower_desinfetion"
+	"$nocull" 1
+}

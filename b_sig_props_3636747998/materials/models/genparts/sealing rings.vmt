@@ -1,0 +1,7 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/GenParts/Sealing rings"
+	"$alphatest" 1
+	$alphatestreference    0.7
+	$opaque 1
+}

@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/alamp/inst_alamp_off"
+	"$alphatest" 1
+	"$nocull" 1
+}

@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	$basetexture "misc/signalis_misc_batterypack"
+
+	$nocull 1
+}

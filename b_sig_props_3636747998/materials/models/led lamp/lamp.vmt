@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+
+	"$basetexture" "models/LED lamp/Lamp"
+	
+	"$emissiveBlendEnabled" "1"
+	"$emissiveBlendTexture" "models/LED lamp/Lamp" 
+	"$emissiveBlendBaseTexture" "models/LED lamp/LampGlow"
+	"$emissiveBlendFlowTexture" "models/LED lamp/Lamp"
+	"$emissiveBlendTint" "[6 6 6]"
+	"$emissiveBlendStrength" "5"
+	"$emissiveBlendScrollVector" "[0.0]"
+}

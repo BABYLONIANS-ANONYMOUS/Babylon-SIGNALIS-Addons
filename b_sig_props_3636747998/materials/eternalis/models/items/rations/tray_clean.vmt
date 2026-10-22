@@ -1,0 +1,12 @@
+patch
+{
+	include "materials/eternalis/models/items/rations/patch/rations_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/rations/tray_clean"
+	}
+}
+
+
+
+

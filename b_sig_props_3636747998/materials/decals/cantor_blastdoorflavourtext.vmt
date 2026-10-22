@@ -1,0 +1,8 @@
+"lightmappedgeneric"
+{
+    "$basetexture" "decals/cantor_blastdoorflavourtext"
+
+    "$decal" 1
+    "$translucent" 1
+    "$decalscale" 0.3
+}

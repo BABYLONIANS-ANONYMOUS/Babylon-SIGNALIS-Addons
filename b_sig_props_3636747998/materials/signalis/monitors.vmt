@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "signalis/monitors"
+	"$bumpmap" "signalis/monitorsbump"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$surfaceprop" "Glass"
+}

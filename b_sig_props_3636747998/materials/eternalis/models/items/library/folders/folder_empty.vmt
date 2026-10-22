@@ -1,0 +1,11 @@
+patch
+{
+	include "materials/eternalis/models/items/library/folders/patch/folders_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/library/folders/folder_empty"
+	}
+}
+
+
+

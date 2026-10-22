@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/chairs_wait/chairs_wait"
+	"$nocull" 1
+}

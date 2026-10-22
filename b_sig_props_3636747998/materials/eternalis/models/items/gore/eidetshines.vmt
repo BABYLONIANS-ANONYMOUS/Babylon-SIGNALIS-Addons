@@ -1,0 +1,12 @@
+patch
+{
+	include "materials/eternalis/models/items/gore/patch/gore_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/items/gore/eidet"
+		$translucent 1
+		$selfilum 1
+	}
+}
+
+

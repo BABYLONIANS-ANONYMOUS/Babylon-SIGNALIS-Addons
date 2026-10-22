@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/drive/inst_drive"
+	"$nocull" 1
+}

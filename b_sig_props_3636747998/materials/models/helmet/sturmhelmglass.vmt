@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/helmet/STURMHELMGLASS"
+	$translucent 1
+}

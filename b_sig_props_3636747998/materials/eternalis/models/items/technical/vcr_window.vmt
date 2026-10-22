@@ -1,0 +1,12 @@
+patch
+{
+	include "materials/eternalis/models/items/technical/patch/technical_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/technical/vcr"	
+		$translucent 1
+	}
+}
+
+
+

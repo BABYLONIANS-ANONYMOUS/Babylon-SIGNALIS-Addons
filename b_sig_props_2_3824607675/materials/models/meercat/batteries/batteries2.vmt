@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/batteries/batteries2"
+	"$nocull" 1
+}

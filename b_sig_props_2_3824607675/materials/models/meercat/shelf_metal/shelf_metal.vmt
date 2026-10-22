@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/shelf_metal/shelf_metal"
+	"$nocull" 1
+}

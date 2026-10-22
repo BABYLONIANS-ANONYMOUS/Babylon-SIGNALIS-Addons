@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+
+	$basetexture "griim/foodpack/crisps_cheeseandonion"
+	"$envmap"			env_cubemap
+	"$envmaptint" "[0.1 0.1 0.1]"
+
+}

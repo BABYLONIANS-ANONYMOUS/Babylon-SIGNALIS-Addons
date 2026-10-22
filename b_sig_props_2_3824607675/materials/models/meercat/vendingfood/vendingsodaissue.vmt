@@ -1,0 +1,12 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/vendingfood/vendingSodaIssue"
+	"$nocull" 1
+
+	"$emissiveblendenabled"	"1"
+	"$emissiveblendstrength"	"1"
+	"$emissiveblendtexture"	"models/meercat/vendingfood/null"
+	"$emissiveblendbasetexture"	"models/meercat/vendingfood/vendingSodaIssue_emission"
+	"$emissiveblendflowtexture"	"models/meercat/vendingfood/null"
+	"$emissiveblendint"		"  [1 1 1] "
+}

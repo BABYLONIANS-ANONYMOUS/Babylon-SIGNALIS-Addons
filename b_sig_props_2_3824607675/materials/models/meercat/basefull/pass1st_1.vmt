@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/basefull/pass1st_1"
+	"$nocull" 1
+}

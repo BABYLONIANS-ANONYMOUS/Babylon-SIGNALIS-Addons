@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/sturmhelm/529_CLOTH"
+	"$nocull" "1"
+}

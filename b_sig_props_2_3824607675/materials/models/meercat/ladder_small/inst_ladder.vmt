@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/ladder_small/inst_ladder"
+	"$nocull" 1
+}

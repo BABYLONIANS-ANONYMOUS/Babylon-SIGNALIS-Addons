@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/postalbox/postalbox"
+	"$alphatest" 1
+	"$nocull" 1
+}

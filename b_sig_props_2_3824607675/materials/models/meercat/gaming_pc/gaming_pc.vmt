@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/gaming_pc/gaming_pc"
+	"$nocull" 1
+}

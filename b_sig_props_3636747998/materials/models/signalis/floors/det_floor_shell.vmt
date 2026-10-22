@@ -1,0 +1,5 @@
+"Vertexlitgeneric"
+{
+	"$basetexture" "models/Signalis/floors/DET_Floor_Shell"
+	"$translucent" 1
+}

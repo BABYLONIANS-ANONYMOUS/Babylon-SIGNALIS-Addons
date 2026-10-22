@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/star/StarEyesRight"
+	"$alphatest" 1
+	"$nocull" 1
+}

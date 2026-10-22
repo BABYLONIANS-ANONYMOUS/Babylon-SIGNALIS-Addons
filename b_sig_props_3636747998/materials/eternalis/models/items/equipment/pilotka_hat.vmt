@@ -1,0 +1,13 @@
+patch
+{
+	include "materials/eternalis/models/items/equipment/patch/equipment_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/equipment/pilotka_hat"
+	}
+}
+
+
+
+
+

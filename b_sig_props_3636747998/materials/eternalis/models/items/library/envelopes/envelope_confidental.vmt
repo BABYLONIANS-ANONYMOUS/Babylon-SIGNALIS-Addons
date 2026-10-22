@@ -1,0 +1,11 @@
+patch
+{
+	include "materials/eternalis/models/items/library/envelopes/patch/envelopes_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/library/envelopes/envelope_confidental"
+	}
+}
+
+
+

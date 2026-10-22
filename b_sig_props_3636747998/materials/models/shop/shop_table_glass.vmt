@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/shop/shop_table_glass"
+	"$surfaceprop" "Metal"
+	"$translucent" "1"
+}

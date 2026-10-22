@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/Signalis/walls/ROT_Walls_Blue"
+	"$bumpmap" "models/Signalis/walls/normals/ROT_Walls_Test_Normals"
+	
+}

@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "misc/signalis_misc_ei_metalworkkit"
+	$nocull 1
+}

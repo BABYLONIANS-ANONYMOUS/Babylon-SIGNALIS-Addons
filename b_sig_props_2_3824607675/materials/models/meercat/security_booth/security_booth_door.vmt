@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/security_booth/security_booth_door"
+	"$nocull" 1
+}

@@ -1,0 +1,19 @@
+patch
+{
+	include "materials/eternalis/models/items/weapons/patch/weapons_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/weapons/ein12"
+
+		$EmissiveBlendEnabled 		1					
+		$EmissiveBlendStrength 		1 				
+		$EmissiveBlendTexture 		"eternalis/models/shaders/white"	
+		$EmissiveBlendBaseTexture 	"eternalis/models/items/weapons/ein12_additive"
+	}
+}
+
+
+
+
+
+

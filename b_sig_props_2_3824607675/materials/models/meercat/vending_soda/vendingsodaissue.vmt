@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/vending_soda/vendingSodaIssue"
+	"$nocull" 1
+}

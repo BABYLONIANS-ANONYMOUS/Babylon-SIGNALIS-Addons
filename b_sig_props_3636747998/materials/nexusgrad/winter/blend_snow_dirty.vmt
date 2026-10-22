@@ -1,0 +1,10 @@
+WorldVertexTransition
+{
+$basetexture "nexusgrad/winter/snow_dirty"
+$basetexture2 "nexusgrad/winter/snow01"
+$bumpmap "nexusgrad/winter/snow_dirty_bump"
+$bumpmap2 "nexusgrad/winter/snow01_bump"
+$surfaceprop "snow"
+
+$blendmodulatetexture "nature/blendtexture01"
+}

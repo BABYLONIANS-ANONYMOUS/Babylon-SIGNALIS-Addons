@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "maps/rp_station25/vertexlitgeneric/main/Catwalk"
+	"$surfaceprop" "Metal"
+	"$translucent" 1
+	
+}

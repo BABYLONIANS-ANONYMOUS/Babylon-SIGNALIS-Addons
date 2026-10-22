@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/basefull/landscape_4"
+	"$nocull" 1
+}

@@ -1,0 +1,14 @@
+patch
+{
+	include "materials/eternalis/models/items/weapons/ammo/patch/ammo_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/weapons/ammo/flakshellbox"
+	}
+}
+
+
+
+
+
+

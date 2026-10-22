@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+
+	$basetexture "griim/foodpack/potato"
+
+
+	 $translucent "1"
+}

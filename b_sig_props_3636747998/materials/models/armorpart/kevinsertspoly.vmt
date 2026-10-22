@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "models/armorpart/kevinsertspoly"
+	$nocull 1
+}

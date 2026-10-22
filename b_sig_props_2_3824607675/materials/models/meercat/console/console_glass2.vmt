@@ -1,0 +1,12 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/console/console_glass2"
+	"$nocull" 1
+
+	"$emissiveblendenabled"	"1"
+	"$emissiveblendstrength"	"1"
+	"$emissiveblendtexture"	"models/meercat/console/null"
+	"$emissiveblendbasetexture"	"models/meercat/console/console_glass2"
+	"$emissiveblendflowtexture"	"models/meercat/console/null"
+	"$emissiveblendint"		"  [1 1 1] "
+}

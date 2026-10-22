@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/bed_frame/bed_frame"
+	"$alphatest" 1
+	"$nocull" 1
+}

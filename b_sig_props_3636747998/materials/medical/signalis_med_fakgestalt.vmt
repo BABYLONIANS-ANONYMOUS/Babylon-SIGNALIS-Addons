@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	$basetexture "medical/signalis_med_fakgestalt"
+
+	$nocull 1
+}

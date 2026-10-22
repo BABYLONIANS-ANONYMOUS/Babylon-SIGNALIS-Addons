@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/Signalis/DET/DET_Misc_Decorations_Babs"
+	"$alphatest" 1
+}

@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/locker/locker"
+	"$nocull" 1
+}

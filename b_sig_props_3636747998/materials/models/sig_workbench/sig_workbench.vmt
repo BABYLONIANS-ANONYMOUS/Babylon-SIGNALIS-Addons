@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models\sig_workbench\sig_workbench"
+    "$model" "1"
+    "$phong" "0"
+
+    "$bumpmap"              ""
+    "$phongboost"              1.1
+    "$phongfresnelranges"      "[1 1 1]"
+ }

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "maps/rp_station25/vertexlitgeneric/main/orangeWall3"
+	"$surfaceprop" "Concrete"
+	
+}

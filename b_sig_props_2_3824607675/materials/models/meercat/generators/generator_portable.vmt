@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/generators/generator_portable"
+	"$nocull" 1
+}

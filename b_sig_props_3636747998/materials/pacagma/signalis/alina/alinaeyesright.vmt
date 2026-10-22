@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/alina/AlinaeyesRight"
+	"$nocull" 1
+	"$translucent" 1
+}

@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/gaming_pc/gaming_pc_glass"
+	"$nocull" 1
+
+	"$emissiveblendenabled"	"1"
+	"$emissiveblendstrength"	"1"
+	"$emissiveblendtexture"	"models/meercat/gaming_pc/null"
+	"$emissiveblendbasetexture"	"models/meercat/gaming_pc/gaming_pc_glass"
+	"$emissiveblendflowtexture"	"models/meercat/gaming_pc/null"
+	"$emissiveblendint"		"  [1 1 1] "
+
+}

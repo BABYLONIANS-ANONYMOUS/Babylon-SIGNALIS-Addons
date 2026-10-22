@@ -1,0 +1,12 @@
+patch
+{
+	include "materials/eternalis/models/items/solitaire/patch/solitaire_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/solitaire/spades/8_spades"
+	}
+}
+
+
+
+

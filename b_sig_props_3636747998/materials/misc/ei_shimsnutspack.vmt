@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "misc/ei_shimsnutspack"
+	$nocull 1
+}

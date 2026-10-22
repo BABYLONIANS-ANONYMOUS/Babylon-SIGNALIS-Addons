@@ -1,0 +1,21 @@
+patch
+{
+	include "materials/eternalis/models/items/goods/patch/goods_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/goods/baggie_cocaine"
+		$translucent 1
+		$nocull 1
+
+		$phong 1
+		$phongexponent	25
+		$phongboost	1
+
+		$phongfresnelranges    "[1 1 0]"
+		$phongwarptexture  "eternalis/models/shaders/white"
+	}
+}
+
+
+
+

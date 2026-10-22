@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/garbage_bin2/garbage_bin2"
+	"$nocull" 1
+}

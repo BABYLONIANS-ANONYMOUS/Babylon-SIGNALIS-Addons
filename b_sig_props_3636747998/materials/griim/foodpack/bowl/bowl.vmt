@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	"$basetexture"	"griim/foodpack/bowl/bowl_diffuse"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.15 0.15 0.15]"
+}

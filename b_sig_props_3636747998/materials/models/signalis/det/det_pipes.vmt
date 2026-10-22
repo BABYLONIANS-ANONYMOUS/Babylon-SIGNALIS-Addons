@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/Signalis/DET/DET_Pipes"
+	"$alphatest" "1"
+}

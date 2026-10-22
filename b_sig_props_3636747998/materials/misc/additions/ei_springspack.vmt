@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "misc/additions/ei_springspack"
+	$nocull 1
+}

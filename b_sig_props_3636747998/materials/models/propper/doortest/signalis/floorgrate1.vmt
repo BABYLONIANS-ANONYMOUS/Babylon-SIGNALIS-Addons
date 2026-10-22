@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"signalis/floorGrate1"
+	"$bumpmap"		"signalis/floorGrate1bump"
+	"$model"		"1"
+}

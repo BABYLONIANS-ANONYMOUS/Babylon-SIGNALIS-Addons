@@ -1,0 +1,21 @@
+patch
+{
+	include "materials/eternalis/models/items/weapons/patch/weapons_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/weapons/kitchen/kitchen_clear"
+
+		$phong "1"
+		$phongexponent "1"
+		$phongboost "5"
+		$phongfresnelranges    "[0.01 0 0]"
+	
+		$phongwarptexture  "eternalis/models/items/misc/iridescence/silver"
+	}
+}
+
+
+
+
+
+

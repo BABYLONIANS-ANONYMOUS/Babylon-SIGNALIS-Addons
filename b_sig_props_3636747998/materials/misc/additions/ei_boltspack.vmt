@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "misc/additions/ei_boltspack"
+	$nocull 1
+}

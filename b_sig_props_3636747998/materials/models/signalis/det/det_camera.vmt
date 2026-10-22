@@ -1,0 +1,12 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Signalis/DET/DET_Camera"
+	"$emissiveBlendEnabled" "1"
+	"$emissiveBlendTexture" "models/Signalis/DET/White" 
+	"$emissiveBlendBaseTexture" "models/Signalis/DET/DET_Camera_emit"
+	"$emissiveBlendFlowTexture" "models/Signalis/DET/White"
+	"$emissiveBlendTint" "[1 1 1]"
+	"$emissiveBlendStrength" "1"
+	"$emissiveBlendScrollVector" "[0.0]"
+}
+

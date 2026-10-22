@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "signalis/symbol5"
+	"$bumpmap" "signalis/symbol5-6Bump"
+	  $decal 1
+         	  $decalscale 0.25
+	"$translucent" 1
+}

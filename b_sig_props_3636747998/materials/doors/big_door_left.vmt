@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "doors/big_door_left"
+	"$translucent" 1
+}

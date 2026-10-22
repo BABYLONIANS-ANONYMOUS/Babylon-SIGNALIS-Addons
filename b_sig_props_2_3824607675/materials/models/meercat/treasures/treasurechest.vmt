@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/treasures/treasurechest"
+	"$nocull" 1
+}

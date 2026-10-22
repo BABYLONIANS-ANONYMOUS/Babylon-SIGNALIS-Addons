@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/telebooth_red/telebooth_red"
+	"$nocull" 1
+}

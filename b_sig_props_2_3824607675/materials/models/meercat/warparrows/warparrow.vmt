@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/warparrows/warparrow"
+	"$nocull" 1
+}

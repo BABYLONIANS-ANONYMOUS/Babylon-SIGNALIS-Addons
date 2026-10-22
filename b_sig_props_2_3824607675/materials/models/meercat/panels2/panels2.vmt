@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/panels2/panels2"
+	"$nocull" 1
+}

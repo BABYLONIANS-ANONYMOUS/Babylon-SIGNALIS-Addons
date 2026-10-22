@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "misc/additions/signalis_misc_maskfilter3"
+	$nocull 1
+}

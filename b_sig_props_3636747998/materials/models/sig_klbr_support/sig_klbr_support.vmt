@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models\sig_KLBR_SUPPORT\sig_KLBR_SUPPORT"
+    "$model" "1"
+    "$phong" "0"
+
+    "$bumpmap"              ""
+    "$phongboost"              1.1
+    "$phongfresnelranges"      "[1 1 1]"
+ }

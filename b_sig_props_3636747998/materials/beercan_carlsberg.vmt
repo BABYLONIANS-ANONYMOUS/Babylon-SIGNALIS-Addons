@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+
+	$basetexture "griim/foodpack/beercan_carlsberg"
+	"$envmap"			env_cubemap
+	"$envmaptint" "[0.25 0.25 0.25]"
+}

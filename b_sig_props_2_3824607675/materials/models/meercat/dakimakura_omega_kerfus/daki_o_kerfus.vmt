@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/dakimakura_omega_kerfus/daki_o_kerfus"
+	"$nocull" 1
+}

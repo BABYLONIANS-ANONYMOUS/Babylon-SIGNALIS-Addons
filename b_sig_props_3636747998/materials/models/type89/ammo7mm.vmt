@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\type89\Ammo7mm"
+	
+	"$nocull" 1
+	
+	"$ambientocclusion" 1
+
+	"$model" 1
+}

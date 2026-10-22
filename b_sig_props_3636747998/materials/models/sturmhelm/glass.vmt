@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/sturmhelm/glass"
+	$translucent 1
+}

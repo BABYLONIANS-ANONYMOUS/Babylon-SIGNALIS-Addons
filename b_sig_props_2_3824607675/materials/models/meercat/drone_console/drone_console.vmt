@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/drone_console/drone_console"
+	"$alphatest" 1
+	"$nocull" 1
+
+	"$emissiveblendenabled"	"1"
+	"$emissiveblendstrength"	"1"
+	"$emissiveblendtexture"	"models/meercat/drone_console/null"
+	"$emissiveblendbasetexture"	"models/meercat/drone_console/drone_console_emission"
+	"$emissiveblendflowtexture"	"models/meercat/drone_console/null"
+	"$emissiveblendint"		"  [1 1 1] "
+}

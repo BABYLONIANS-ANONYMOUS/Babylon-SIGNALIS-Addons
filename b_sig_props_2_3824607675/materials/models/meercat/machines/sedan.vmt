@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/machines/sedan"
+	"$nocull" 1
+}

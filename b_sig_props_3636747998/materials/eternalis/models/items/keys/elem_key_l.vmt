@@ -1,0 +1,8 @@
+patch
+{
+	include "materials/eternalis/models/items/keys/patch/keys_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/keys/elem_key_l"
+	}
+}

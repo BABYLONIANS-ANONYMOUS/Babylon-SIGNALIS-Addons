@@ -1,0 +1,11 @@
+vertexlitgeneric
+{
+	$halflambert 1
+	$nocull 1
+	$model 1
+	$ambientocclusion 1
+	
+         	$bumpmap "eternalis/models/shaders/n"
+              	$lightwarptexture "eternalis/models/shaders/lightwarps/bwgradient"	
+}	
+

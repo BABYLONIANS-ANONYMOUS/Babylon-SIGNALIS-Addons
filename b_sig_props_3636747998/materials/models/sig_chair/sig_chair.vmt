@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models\SIG_CHAIR\SIG_CHAIR"
+    "$model" "1"
+    "$phong" "0"
+
+    "$bumpmap"              ""
+    "$phongboost"              1.1
+    "$phongfresnelranges"      "[1 1 1]"
+ }

@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/klbr/Kolibri"
+	"$nocull" 1
+	"$detail" "pacagma/signalis/klbr/Kolibri_e"
+	"$detailscale" "1"
+	"$detailblendfactor" "0.8"
+	"$detailblendmode" "5"
+}

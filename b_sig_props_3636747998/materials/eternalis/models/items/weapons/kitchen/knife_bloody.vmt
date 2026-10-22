@@ -1,0 +1,14 @@
+patch
+{
+	include "materials/eternalis/models/items/weapons/patch/weapons_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/weapons/kitchen/kitchen_bloody"
+	}
+}
+
+
+
+
+
+

@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/Signalis/RES/Plastic011_1K_Color"
+	"$bumpmap" "models/Signalis/RES/Plastic011_1K_NormalGL"
+}

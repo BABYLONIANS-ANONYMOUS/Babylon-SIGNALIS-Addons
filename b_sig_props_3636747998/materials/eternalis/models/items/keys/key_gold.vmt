@@ -1,0 +1,20 @@
+patch
+{
+	include "materials/eternalis/models/items/keys/patch/keys_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/keys/key_gold"
+		$bumpmap "eternalis/models/items/misc/ring_bride_n"
+
+		$phong "1"
+		$phongexponent "1"
+		$phongboost "5"
+		$phongfresnelranges    "[0.1 0 0]"
+	
+		$phongwarptexture  "eternalis/models/items/misc/iridescence/gold"
+		$phongexponenttexture "eternalis/models/items/misc/ring_ring_bride_n"
+
+		$phongalbedotint "1"
+		$phongalbedoboost 25
+	}
+}

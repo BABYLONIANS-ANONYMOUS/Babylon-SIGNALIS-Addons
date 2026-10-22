@@ -1,0 +1,8 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Gunpowred/Gunpowder_pistolen"
+               $alphatest 1
+               $alphatestreference 0.5
+               $allowalphatocoverage 1
+
+}

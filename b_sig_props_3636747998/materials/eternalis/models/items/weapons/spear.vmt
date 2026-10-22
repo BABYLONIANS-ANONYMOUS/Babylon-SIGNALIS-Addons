@@ -1,0 +1,24 @@
+patch
+{
+	include "materials/eternalis/models/items/weapons/patch/weapons_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/weapons/spear"
+				
+		$phong "1"
+		$phongexponent "10"
+		$phongboost "1"
+		$phongfresnelranges    "[0.01 100 0]"
+	
+		$phongwarptexture  "eternalis/models/items/misc/iridescence/gold"
+
+		$phongalbedotint "10"
+		$phongalbedoboost 250
+	}
+}
+
+
+
+
+
+

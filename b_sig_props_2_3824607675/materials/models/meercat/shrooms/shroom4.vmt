@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/shrooms/shroom4"
+	"$nocull" 1
+}

@@ -1,0 +1,5 @@
+"Vertexlitgeneric"
+{
+	"$basetexture" "models/Signalis/floors/RES_Floor_Tiles_Notrim_Patterned"
+	"$translucent" 1
+}

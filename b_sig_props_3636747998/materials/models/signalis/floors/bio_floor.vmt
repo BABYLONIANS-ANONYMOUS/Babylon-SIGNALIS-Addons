@@ -1,0 +1,6 @@
+"Vertexlitgeneric"
+{
+	"$basetexture" "models/Signalis/floors/BIO_Floor"
+	"$translucent" 1
+	"$bumpmap" "models/Signalis/floors/normals/BIO_Floor_Normal"
+}

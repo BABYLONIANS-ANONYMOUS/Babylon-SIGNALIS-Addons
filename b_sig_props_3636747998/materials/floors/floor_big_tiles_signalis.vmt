@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "floors/floor_big_tiles_signalis"
+	"$surfaceprop" "Tile"
+}

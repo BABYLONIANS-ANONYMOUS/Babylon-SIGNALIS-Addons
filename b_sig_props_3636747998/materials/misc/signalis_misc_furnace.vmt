@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "misc/signalis_misc_furnace"
+	$nocull 1
+}

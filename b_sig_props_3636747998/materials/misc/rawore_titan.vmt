@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "misc/rawore_titan"
+	$nocull 1
+}

@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/driverwiper/drivewiper"
+	"$nocull" 1
+}

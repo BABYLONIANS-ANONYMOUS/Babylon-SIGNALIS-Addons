@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/mynah/Mynahgun"
+	"$nocull" 1
+	"$detail" "pacagma/signalis/mynah/Mynahgun_e"
+	"$detailscale" "1"
+	"$detailblendfactor" "0.8"
+	"$detailblendmode" "5"
+}

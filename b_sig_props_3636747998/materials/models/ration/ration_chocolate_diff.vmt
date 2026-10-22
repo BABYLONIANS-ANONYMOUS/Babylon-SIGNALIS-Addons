@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/ration/ration_Chocolate_DIFF"
+	"$bumpmap" "models/ration/ration_Chocolate_NORM"
+	"$surfaceprop" "Default"
+}

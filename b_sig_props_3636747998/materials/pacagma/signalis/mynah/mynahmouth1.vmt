@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "pacagma/signalis/mynah/Mynahmouth1"
+	"$nocull" 1
+	"$translucent" 1
+}

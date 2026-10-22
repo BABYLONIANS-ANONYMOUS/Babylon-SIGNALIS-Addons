@@ -1,0 +1,22 @@
+patch
+{
+	include "materials/eternalis/models/items/equipment/patch/equipment_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/equipment/star_shield"
+		$translucent 1
+		$nocull 0
+
+		$phong 1
+		$phongexponent	100
+		$phongboost	10
+
+		$phongfresnelranges    "[1 1 0]"
+		$phongwarptexture  "eternalis/models/items/equipment/star_shield"
+	}
+}
+
+
+
+
+

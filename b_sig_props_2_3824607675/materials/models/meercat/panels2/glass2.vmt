@@ -1,0 +1,11 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/panels2/glass2"
+	"$nocull" 1
+
+	"$emissiveblendenabled"	"1"
+	"$emissiveblendstrength"	"1"
+	"$emissiveblendtexture"	"models/meercat/panels2/null"
+	"$emissiveblendbasetexture"	"models/meercat/panels2/glass2"
+	"$emissiveblendflowtexture"	"models/meercat/panels2/null"
+}

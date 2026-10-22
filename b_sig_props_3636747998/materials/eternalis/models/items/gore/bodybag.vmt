@@ -1,0 +1,10 @@
+patch
+{
+	include "materials/eternalis/models/items/gore/patch/gore_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/items/gore/bodybag"
+	}
+}
+
+

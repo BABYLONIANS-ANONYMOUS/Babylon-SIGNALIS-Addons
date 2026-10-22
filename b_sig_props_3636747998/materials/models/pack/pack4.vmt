@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models\pack\pack4"
+    "$model" "1"
+    "$phong" "0"
+ }

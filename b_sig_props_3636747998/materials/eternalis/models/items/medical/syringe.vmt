@@ -1,0 +1,21 @@
+patch
+{
+	include "materials/eternalis/models/items/medical/patch/medical_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/medical/syringe"
+		$translucent 1
+		$nocull 0
+
+		$phong 1
+		$phongexponent	100
+		$phongboost	10
+
+		$phongfresnelranges    "[1 1 0]"
+		$phongwarptexture  "eternalis/models/shaders/white"
+	}
+}
+
+
+
+

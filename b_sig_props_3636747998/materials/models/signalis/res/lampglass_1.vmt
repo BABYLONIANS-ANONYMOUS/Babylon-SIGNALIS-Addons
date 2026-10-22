@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\signalis\RES\LampGlass_1"
+		
+	"$nocull" 1
+}

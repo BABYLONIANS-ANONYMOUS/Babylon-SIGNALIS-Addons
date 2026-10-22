@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/shop/shop_table"
+	"$surfaceprop" "Metal"
+}

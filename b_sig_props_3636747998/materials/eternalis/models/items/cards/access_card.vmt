@@ -1,0 +1,11 @@
+patch
+{
+	include "materials/eternalis/models/items/cards/patch/cards_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/items/cards/access_card"
+		$bumpmap "eternalis/models/items/cards/access_card_n"
+	}
+}
+
+

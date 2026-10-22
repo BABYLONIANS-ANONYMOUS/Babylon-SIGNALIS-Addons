@@ -1,0 +1,8 @@
+patch
+{
+	include "materials/eternalis/models/items/misc/patch/misc_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/misc/totem_sacrifice"
+	}
+}

@@ -1,0 +1,11 @@
+WorldVertexTransition
+{
+$basetexture "exor/ground_stones03"
+$basetexture2 "nexusgrad/winter/snow01"
+$bumpmap "exor/ground_stones02_normal"
+$bumpmap2 "nexusgrad/winter/snow01_bump"
+$surfaceprop "rock"
+$surfaceprop2 "snow"
+
+$blendmodulatetexture "nature/blendtexture01"
+}

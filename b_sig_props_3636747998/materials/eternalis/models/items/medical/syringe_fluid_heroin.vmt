@@ -1,0 +1,15 @@
+patch
+{
+	include "materials/eternalis/models/items/medical/patch/medical_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/medical/syringe"
+		$nocull 0	
+
+		$color2 "{220 150 0}"
+	}
+}
+
+
+
+

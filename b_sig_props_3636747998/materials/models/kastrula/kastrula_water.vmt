@@ -1,0 +1,8 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Kastrula/Kastrula_water"
+
+               $alphatest 1
+               $alphatestreference 0.5
+               $allowalphatocoverage 1
+}

@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/radiotower_ledder/radiotower_top"
+	"$alphatest" 1
+	"$nocull" 1
+}

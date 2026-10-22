@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "signalis/orangeWall2"
+	"$bumpmap" "signalis/orangeWall2bump"
+	"$ssbump" 1
+	"$surfaceprop" "Concrete"
+	
+}

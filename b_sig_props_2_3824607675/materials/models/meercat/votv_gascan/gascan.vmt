@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/meercat/votv_gascan/gascan"
+	$nocull 1
+}

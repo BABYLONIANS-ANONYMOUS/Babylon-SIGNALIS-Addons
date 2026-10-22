@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "models/ammopmo/twelveseven"
+	$nocull 1
+}

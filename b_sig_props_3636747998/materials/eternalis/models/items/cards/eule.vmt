@@ -1,0 +1,22 @@
+patch
+{
+	include "materials/eternalis/models/items/cards/patch/cards_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/items/cards/eule"
+		$bumpmap "eternalis/models/items/cards/avatar_n"
+
+		$phong "1"
+		$phongexponent "0"
+		$phongboost "5"
+		$phongfresnelranges    "[1 10 45]"
+	
+		$phongwarptexture  "eternalis/models/items/cards/iridescence/pinkish_cyan"
+		$phongexponenttexture "eternalis/models/items/cards/avatar_n"
+
+		$phongalbedotint "1"
+		$phongalbedoboost 25
+	}
+}
+
+

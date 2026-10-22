@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/vent/inst_baseVentGrate"
+	"$nocull" 1
+}

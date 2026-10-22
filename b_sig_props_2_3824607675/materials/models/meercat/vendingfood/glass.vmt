@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/vendingfood/glass"
+	"$translucent" 1
+}

@@ -1,0 +1,9 @@
+patch
+{
+	include "materials/eternalis/models/items/medical/patch/medical_common.vmt"
+	insert
+	{
+		$basetexture "eternalis/models/items/medical/adrenaline"
+		$nocull 1
+	}
+}

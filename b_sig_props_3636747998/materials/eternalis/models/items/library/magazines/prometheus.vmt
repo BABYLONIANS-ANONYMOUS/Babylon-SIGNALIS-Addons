@@ -1,0 +1,14 @@
+patch
+{
+	include "materials/eternalis/models/items/library/magazines/patch/magazines_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/library/magazines/prometheus"
+	}
+}
+
+
+
+
+
+

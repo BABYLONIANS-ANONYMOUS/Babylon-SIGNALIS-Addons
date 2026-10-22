@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "misc/signalis_misc_ei_armrepairkit_small"
+	$nocull 1
+}

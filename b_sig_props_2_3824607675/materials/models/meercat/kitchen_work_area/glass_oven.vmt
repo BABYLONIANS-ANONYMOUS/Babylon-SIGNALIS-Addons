@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/kitchen_work_area/glass_oven"
+	"$nocull" 1
+	"$translucent" 1
+}

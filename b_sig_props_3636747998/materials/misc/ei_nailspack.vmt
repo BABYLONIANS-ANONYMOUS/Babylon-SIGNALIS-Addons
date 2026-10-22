@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "misc/ei_nailspack"
+	$nocull 1
+}

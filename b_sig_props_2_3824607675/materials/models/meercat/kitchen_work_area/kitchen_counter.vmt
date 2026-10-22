@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/meercat/kitchen_work_area/kitchen_counter"
+	"$nocull" 1
+}

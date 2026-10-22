@@ -1,0 +1,16 @@
+patch
+{
+	include "materials/eternalis/models/items/equipment/patch/equipment_common.vmt"
+	insert
+	{
+		"$basetexture" "eternalis/models/items/equipment/flashlight_on"
+
+		$selfillum 1
+		$emissiveblend "eternalis/models/items/equipment/flashlight_on"
+	}
+}
+
+
+
+
+
